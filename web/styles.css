@@ -1,11 +1,11 @@
 :root {
-  --bg: #0f172a;
-  --surface: #1e293b;
-  --surface-hover: #273549;
-  --border: #334155;
-  --text: #f8fafc;
-  --text-muted: #94a3b8;
-  --accent: #38bdf8;
+  --bg: #101010;
+  --surface: #181818;
+  --surface-hover: #222222;
+  --border: #262626;
+  --text: #f3f5f7;
+  --text-muted: #777777;
+  --accent: #f3f5f7;
   --good: #22c55e;
   --warn: #eab308;
   --bad: #ef4444;
@@ -73,7 +73,7 @@ h1 {
 .tab-btn.active,
 .mode-btn.active {
   background: var(--accent);
-  color: #0f172a;
+  color: #101010;
   border-color: var(--accent);
 }
 
