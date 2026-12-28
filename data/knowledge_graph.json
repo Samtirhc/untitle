@@ -1,0 +1,561 @@
+{
+  "generated_at": "2026-12-28T05:43:27.662698+00:00",
+  "mode1_topic_entity": {
+    "nodes": [
+      {
+        "id": "c6caf96f59b1a341",
+        "label": "Hezbollah's top military commander killed in Israeli air strike",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "e986c20bd5d1efc5",
+        "label": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "bb28e622952efd44",
+        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "1a50a51f4c0107d9",
+        "label": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "41a07f670976962d",
+        "label": "Finland accuses Russia of new airspace violation, days after shooting down suspe",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "71a67b355a98c127",
+        "label": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "393d1392e4441ab8",
+        "label": "People killed in crush at Cameroon stadium before Tiakola concert",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "458577b4eab5d0f2",
+        "label": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "ca00577a794f4e33",
+        "label": "Turkey put Hamas chief under protection over Israel assassination fears, Palesti",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "a0c3d31fea72fdaa",
+        "label": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "098e26ee6cf8dd90",
+        "label": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeer",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "1b708be9b03324d7",
+        "label": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "c5675ab440fffbed",
+        "label": "Will Serbia’s New Government Take On Russia? - The New York Times",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "6f5c310aa01ff790",
+        "label": "Israeli fire kills at least 10 people in Gaza, and other Mideast news - AP News",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "1046269e70bd9d41",
+        "label": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce - Bloomberg.com",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "ec45af00c746d8e3",
+        "label": "20 women killed in second Nigeria stampede during Christmas food distribution - ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "570168e4c43ced46",
+        "label": "Iraq deploys security forces after Iran-backed militia threatens to target US em",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "68c852c0a3a36486",
+        "label": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jaze",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "db03496ac9524bcf",
+        "label": "Boko Haram attack killed 56 Chadian soldiers, wounded 145 - Euronews.com",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "8c246d4813e28fb7",
+        "label": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message -",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "29555ca2ef15aa05",
+        "label": "\"อธิบดี DSI\" ยืนยันเดินหน้าติดตามจับกุม \"จิมมี่\" ไม่รอมอบตัว - Thairath.co.th",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "a278ba2b73e09625",
+        "label": "กรมอุตุฯ เตือนไทยตอนบนหนาวลงอีก 1-3 องศาฯ ยอดดอยแตะ 3 องศาฯ ใต้ฝนหนัก | ข่าวหุ้น",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "7faa5e0a2accb430",
+        "label": "M6 มุ่งหน้าอีสานรถแน่น-ชนท้ายหลายจุด ตร.เปิดช่องทางพิเศษ ถนนมิตรภาพโคราชเร่งระบา",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "79f9eb29dcfc2787",
+        "label": "รัฐบาลเข้มตรวจแอลกอฮอล์ในเลือด 29 ธ.ค. 69 – 4 ม.ค. 70 ลดอุบัติเหตุช่วงปีใหม่ 70 ",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "4bbc38a25db8a79c",
+        "label": "อบจ.ขอนแก่นนำร่อง 58 รพ.สต. ใน 3 อำเภอ ตั้งเป้าเพิ่มแพทย์ครอบครัวอย่างน้อย 3 วัน",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "410763a61b034586",
+        "label": "'ธนกร' ไม่หวั่นโพล 'อนุทิน' ความนิยมตก ชี้ภาคธุรกิจยังหนุน มั่นใจทุกนโยบายดันคะแ",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "962c15c561b571e2",
+        "label": "ตำรวจสอบสวนกลางยึดสปีดโบ๊ทโยงขบวนการค้ามนุษย์เกาะถ่าน เร่งตรวจ DNA ขยายผลถึงผู้อ",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "1501a94bfc1c1824",
+        "label": "สารหนูประปาชุมชนเชียงรายพุ่งเกินมาตรฐาน 25 เท่า แหล่งน้ำในโรงเรียนพบปนเปื้อนแล้ว",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "aa6ff0a082067ae7",
+        "label": "อนุทินดับกระแสเปิดด่านไทย-กัมพูชา ย้ำยังไม่มีความเป็นไปได้ - thansettakij",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "c3e256231f79a63e",
+        "label": "รำลึก 117 ปี โรงเรียนนายร้อยชั้นมัธยม ประดับยศร้อยตรี 324 นาย - ททบ. 5",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 65.0
+      }
+    ],
+    "edges": [
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "e986c20bd5d1efc5",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "71a67b355a98c127",
+        "weight": 0.6,
+        "reason": "Shared entities: Hezbollah"
+      },
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "098e26ee6cf8dd90",
+        "weight": 0.6,
+        "reason": "Shared entities: Hezbollah"
+      },
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "1b708be9b03324d7",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "6f5c310aa01ff790",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "e986c20bd5d1efc5",
+        "target": "1b708be9b03324d7",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli, Netanyahu, Pro"
+      },
+      {
+        "source": "e986c20bd5d1efc5",
+        "target": "6f5c310aa01ff790",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "1a50a51f4c0107d9",
+        "target": "1046269e70bd9d41",
+        "weight": 0.6,
+        "reason": "Shared entities: Russian"
+      },
+      {
+        "source": "41a07f670976962d",
+        "target": "c5675ab440fffbed",
+        "weight": 0.6,
+        "reason": "Shared entities: Russia"
+      },
+      {
+        "source": "71a67b355a98c127",
+        "target": "a0c3d31fea72fdaa",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas"
+      },
+      {
+        "source": "71a67b355a98c127",
+        "target": "098e26ee6cf8dd90",
+        "weight": 0.6,
+        "reason": "Shared entities: Beirut, Hezbollah"
+      },
+      {
+        "source": "71a67b355a98c127",
+        "target": "ec45af00c746d8e3",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas"
+      },
+      {
+        "source": "71a67b355a98c127",
+        "target": "8c246d4813e28fb7",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas"
+      },
+      {
+        "source": "a0c3d31fea72fdaa",
+        "target": "ec45af00c746d8e3",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas, Nigeria"
+      },
+      {
+        "source": "a0c3d31fea72fdaa",
+        "target": "8c246d4813e28fb7",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas"
+      },
+      {
+        "source": "1b708be9b03324d7",
+        "target": "6f5c310aa01ff790",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "ec45af00c746d8e3",
+        "target": "8c246d4813e28fb7",
+        "weight": 0.6,
+        "reason": "Shared entities: Christmas"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "a278ba2b73e09625",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "7faa5e0a2accb430",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "79f9eb29dcfc2787",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "410763a61b034586",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "962c15c561b571e2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "29555ca2ef15aa05",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "a278ba2b73e09625",
+        "target": "7faa5e0a2accb430",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "a278ba2b73e09625",
+        "target": "79f9eb29dcfc2787",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "a278ba2b73e09625",
+        "target": "410763a61b034586",
+        "weight": 0.6,
+        "reason": "Shared entities: Thaipost"
+      },
+      {
+        "source": "a278ba2b73e09625",
+        "target": "962c15c561b571e2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "a278ba2b73e09625",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thaipost"
+      },
+      {
+        "source": "7faa5e0a2accb430",
+        "target": "79f9eb29dcfc2787",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thai PBS, Thairath, TrueID"
+      },
+      {
+        "source": "7faa5e0a2accb430",
+        "target": "410763a61b034586",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "7faa5e0a2accb430",
+        "target": "962c15c561b571e2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "7faa5e0a2accb430",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "7faa5e0a2accb430",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "79f9eb29dcfc2787",
+        "target": "410763a61b034586",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "79f9eb29dcfc2787",
+        "target": "962c15c561b571e2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "79f9eb29dcfc2787",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "79f9eb29dcfc2787",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "410763a61b034586",
+        "target": "962c15c561b571e2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "410763a61b034586",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thaipost, Thairath"
+      },
+      {
+        "source": "410763a61b034586",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "962c15c561b571e2",
+        "target": "1501a94bfc1c1824",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "962c15c561b571e2",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "1501a94bfc1c1824",
+        "target": "aa6ff0a082067ae7",
+        "weight": 0.6,
+        "reason": "Shared entities: TNN Thailand, Thairath"
+      }
+    ]
+  },
+  "mode2_cause_effect": {
+    "nodes": [
+      {
+        "id": "c6caf96f59b1a341",
+        "label": "Hezbollah's top military commander killed in Israeli air strike",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "e986c20bd5d1efc5",
+        "label": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "bb28e622952efd44",
+        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "1a50a51f4c0107d9",
+        "label": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "41a07f670976962d",
+        "label": "Finland accuses Russia of new airspace violation, days after shooting down suspe",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "71a67b355a98c127",
+        "label": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "393d1392e4441ab8",
+        "label": "People killed in crush at Cameroon stadium before Tiakola concert",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "458577b4eab5d0f2",
+        "label": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "ca00577a794f4e33",
+        "label": "Turkey put Hamas chief under protection over Israel assassination fears, Palesti",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "a0c3d31fea72fdaa",
+        "label": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "098e26ee6cf8dd90",
+        "label": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeer",
+        "category": "politics",
+        "region": "US"
+      },
+      {
+        "id": "1b708be9b03324d7",
+        "label": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+        "category": "politics",
+        "region": "US"
+      }
+    ],
+    "edges": [],
+    "status": "skipped_no_api_key"
+  }
+}
