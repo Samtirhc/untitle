@@ -80,8 +80,7 @@ function renderFeed() {
     if (region !== "ALL" && art.region !== region) return false;
     if (category !== "ALL" && art.category !== category) return false;
     if ((art.credibility_score || 0) < minCred) return false;
-    if (window.matchesDateFilter && !window.matchesDateFilter(art.published_at)) return false; ใน renderFeed()
-    
+    if (window.matchesDateFilter && !window.matchesDateFilter(art.published_at)) return false;
 
     if (query) {
       const searchable = [
