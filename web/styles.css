@@ -303,3 +303,55 @@ h1 {
   padding-left: 1.1rem;
   font-size: 0.85rem;
 }
+
+/* Date Filter Module */
+.date-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.date-filter-row select,
+.date-filter-row input[type="date"] {
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  color-scheme: dark;
+}
+
+.date-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.date-sep {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.date-reset-btn {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--border);
+  padding: 0.42rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.date-reset-btn:hover {
+  background: var(--surface-hover);
+}
+
+.hidden {
+  display: none !important;
+}
