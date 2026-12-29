@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-28T15:42:51.676082+00:00",
+  "generated_at": "2026-12-29T01:08:49.770507+00:00",
   "mode1_topic_entity": {
     "nodes": [
-      {
-        "id": "86927aa3d9988afa",
-        "label": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bang",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
-      {
-        "id": "aa1b5f8143bb5033",
-        "label": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missil",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
       {
         "id": "3f73da3aab01ebd2",
         "label": "Serbia's student-led movement declares victory in presidential election",
@@ -32,17 +18,17 @@
       },
       {
         "id": "4dce5960e0102786",
-        "label": "Japan executes man who stabbed 19 people in a care home",
+        "label": "Japan executes man who stabbed 19 people to death in a care home",
         "category": "politics",
         "region": "EU",
         "credibility_score": 87.5
       },
       {
-        "id": "bb28e622952efd44",
-        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "id": "80787b264e9098e9",
+        "label": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "category": "politics",
         "region": "EU",
-        "credibility_score": 87.5
+        "credibility_score": 80.0
       },
       {
         "id": "6263e927d1d273a5",
@@ -54,6 +40,13 @@
       {
         "id": "c324f4808337d4d9",
         "label": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "aa1b5f8143bb5033",
+        "label": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missil",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -75,6 +68,13 @@
       {
         "id": "f47567dab1f9744c",
         "label": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "bb28e622952efd44",
+        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -87,183 +87,232 @@
         "credibility_score": 80.0
       },
       {
-        "id": "d2fa040d7f5f4e60",
-        "label": "US strikes Cuba in a major escalation after threatening the island for months",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 85.0
-      },
-      {
-        "id": "cb61422e79684f9a",
-        "label": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before n",
+        "id": "e986c20bd5d1efc5",
+        "label": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
         "category": "politics",
-        "region": "US",
+        "region": "EU",
         "credibility_score": 80.0
       },
       {
-        "id": "1f81932e5ea6ea90",
-        "label": "US strike on Cuba a clear breach of international law , Catherine Connolly says",
+        "id": "4a0095544ef7f406",
+        "label": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "e0e31a33b9d63fc9",
+        "label": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "685e3d160f100d54",
+        "label": "'I'm not a size 10!' - Your rights to return Christmas presents",
         "category": "economy",
-        "region": "GLOBAL",
+        "region": "EU",
         "credibility_score": 80.0
       },
       {
-        "id": "114c0b44caa623d9",
-        "label": "US strike on Cuba a clear breach of international law , Catherine Connolly says",
+        "id": "100d83b27df88300",
+        "label": "Rail passengers in parts of UK urged not to travel due to disruption and 'extrem",
         "category": "economy",
-        "region": "GLOBAL",
+        "region": "EU",
         "credibility_score": 80.0
       },
       {
-        "id": "a37680b33aecd0d7",
-        "label": "Carlow / Kilkenny Senator criticises US attack on Cuba",
-        "category": "economy",
-        "region": "GLOBAL",
+        "id": "40fc888e4115d2c8",
+        "label": "ประวัติ “อลงกต วรกี” สว.คนดัง 1 ในกลุ่ม 25 สว. ถูกศาลสั่งหยุดปฏิบัติหน้าที่ - Th",
+        "category": "general",
+        "region": "TH",
         "credibility_score": 80.0
       },
       {
-        "id": "3a0487c3581876ee",
-        "label": "Japan executes two death-row inmates - Al Jazeera",
+        "id": "a56662c5289ea6a8",
+        "label": "Ousted Bangladesh PM Hasina says she was blocked from returning home - Courthous",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
-        "id": "4da4d0402fccada5",
-        "label": "Serbia: Radomir Saičić vows to be president for all after election win - Euronew",
+        "id": "a6db5a2b5e77c712",
+        "label": "Japan executes mass killer who carried out deadliest attack in country's modern ",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
-        "id": "083e869391c55cbb",
-        "label": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party S",
+        "id": "e92500aa9c9c92be",
+        "label": "Serbia’s student movement says its candidate Radomir Saicic won the presidential",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
         "id": "92db21199a7e72aa",
-        "label": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com",
+        "label": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
-        "id": "7e2d3014fd199d73",
-        "label": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - Reuters",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 72.5
-      },
-      {
-        "id": "d7a0891be442b554",
-        "label": "ทรัมป์ประกาศโจมตีคิวบา บีบรัฐบาลคอมมิวนิสต์ยอมสละอำนาจ - Thaipost.net",
+        "id": "0fcc475fa868b613",
+        "label": "ล่า'จิมมี่'ปิดคดีกันจอมพลังสู่หมายจับ'ล็อต2'!!! - Thaipost.net",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "66269a1b12424999",
-        "label": "เส้นทางเลี่ยงรถติดปีใหม่ 2570 กรมทางหลวงแนะทางเลือกจากกรุงเทพฯ สู่ทุกภูมิภาค - T",
+        "id": "e9520ead2bbfd1db",
+        "label": "“อนุทิน” โพสต์กินอาหารอีสาน หลังกลับจากจีน แซวตัวเอง “เช้าชุมเย็นชิม” - pptvhd36",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "e0bb6e67e1c03e60",
-        "label": "\"ถนนสายเอเชีย\" ขาออกอยุธยา มุ่งหน้าภาคเหนือ รถแน่นตลอดวัน มีชะลอตัวช่วงขึ้นสะพาน",
+        "id": "3a31f7f4af838cf5",
+        "label": "7 วันอันตรายปีใหม่ เลิก?นับศพรายวัน - Thairath.co.th",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "30190875f6ea2608",
-        "label": "South Africa condemns US military strikes against Cuba, foreign ministry says - ",
+        "id": "1d55cc1ed680379a",
+        "label": "อดีตนายกฯหญิงบังกลาเทศตลอดกาล “ชีค ฮาสินา” โดนปฎิเสธห้ามกลับเข้าประเทศผ่านพรมแดน",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 72.5
+      },
+      {
+        "id": "17aa35faa2ecd568",
+        "label": "สหรัฐฯ-จีนตึงเครียดอีกรอบ! \"ทรัมป์\" เบี้ยวไม่เซ็นส่งออกชิป AI - ททบ. 5",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "faae71a8c830bf38",
+        "label": "BitOK เผยผู้โจมตี Coinbase โอนเงิน $400,000 ก่อนเจาะระบบหลายวัน - CoinMarketCap",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "04bd7ecde075911a",
+        "label": "Bitcoin ร่วงหลุด 48,500 ดอลลาร์ หลังหมดแรงส่งคริสต์มาส สถิติเผย 7 ใน 10 ปีราคามั",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "16da0f0675fc8464",
+        "label": "Putin tells Finland’s president a malfunction sent missile into Finnish territor",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "89c6cdd469a0bdf3",
-        "label": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and",
+        "id": "3ef9c274f71d4cf0",
+        "label": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear - The New ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "0fb09acc143462f5",
+        "label": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "29ceed9d1b5cd6c6",
+        "label": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctri",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "f5bf0ccdc457d4b4",
+        "label": "Gaza Death Toll Hits a Grim New Milestone - Newser",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "7d6e27a44c533a07",
+        "label": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "e4fac3125d7fbe67",
+        "label": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia - The New Y",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
         "id": "f94999b967657706",
-        "label": "One dead, four injured after apartment building collapses in western Germany - R",
+        "label": "Rescuers race to find survivors after German building collapse kills at least tw",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "1f68b41f57cb6b32",
-        "label": "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat - Al Jazee",
+        "id": "d8096c3457d30599",
+        "label": "The Pope Got a Puppy - The Cut",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "8802cf0e55281ef4",
-        "label": "At least 21 dead in stampede ahead of French rapper's concert, authorities say -",
+        "id": "665247d678ce1aec",
+        "label": "Embattled education minister Yoshihiro Seki resigns - The Japan Times",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "d1465601b3fdebc0",
-        "label": "2026 in environment and climate - PBS",
+        "id": "4a125e68fdf137d5",
+        "label": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow - Euronews.co",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "569c101343000ef9",
-        "label": "A third stampede in Nigeria in 2 days kills 12 people - AP News",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "c5e5c9b136531d21",
-        "label": "กองทัพแจง \"กัน จอมพลัง\" บริจาคช่วงปะทะไทย-กัมพูชา รื้อคอนเทนเนอร์ที่ตราด รอศาลสั",
+        "id": "debb8e6989f1686e",
+        "label": "ราคาน้ำมันดิบปิดลดลง การโจมตีคิวบาของสหรัฐแทบไม่กระทบตลาด - bangkokbiznews",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "f9115de1eceaf04d",
-        "label": "ศาลฎีการับฟ้อง \"คดีโกงเลือก สว.\" 25 สว. หยุดปฏิบัติหน้าที่ - BBC",
+        "id": "30e3f9808dbd4bfa",
+        "label": "มวลอากาศเย็นอ่อนกำลัง ไทยตอนบนอุ่นขึ้น-หมอกบางเช้า ยอดดอยยังหนาวจัด 4 องศาฯ มีน้",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "6034b623fffa3ae4",
-        "label": "กรมอุตุฯ เตือน อากาศหนาวเย็น ฉบับ 10 ไทยตอนบนยังมีอากาศเย็นถึงหนาว - อมรินทร์ทีว",
+        "id": "5e1e19171429ab10",
+        "label": "อนุทิน ถกผู้นำลุ่มแม่โขง-ล้านช้าง ชู ทศวรรษทอง MLC ผนึกแก้ มลพิษ-ปราบสแกม - Mati",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "9fa19fa6cacd77b6",
-        "label": "แม่โขง-ล้านช้างกับสิ่งแวดล้อมไทย | สุรชาติ บำรุงสุข - มติชนออนไลน์",
+        "id": "d29b33376fe66947",
+        "label": "ตร. ออกหมายจับ 14 ราย คดีค้ามนุษย์เกาะเตาถ่าน พบข้าราชการเอี่ยว พร้อมขอ ‘หมายแดง",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "911a70059af3a417",
-        "label": "จ่อออก 'หมายแดง' ล่าแก๊งค้ามนุษย์ 'เกาะเตาถ่าน' หนีออกนอกประเทศ - bangkokbiznews",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "a0db3683148bef99",
-        "label": "สรรพสามิต ปล่อยแถวสายตรวจ รณรงค์ลดอุบัติเหตุปีใหม่ คุมเข้มขายแอลกอฮอล์ - มติชนออ",
+        "id": "66269a1b12424999",
+        "label": "เส้นทางเลี่ยงรถติดปีใหม่ 2570 กรมทางหลวงแนะทางเลือกจากกรุงเทพฯ สู่ทุกภูมิภาค - T",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
@@ -276,628 +325,561 @@
         "credibility_score": 65.0
       },
       {
-        "id": "4e98c5bd31c02f90",
-        "label": "artificial intelligence กับการเร่งพัฒนามนุษยชาติ - TrueID InTrend",
+        "id": "21f59257939edc9b",
+        "label": "จีนลุย 'กฎหมาย AI' ฉบับแรก เข้ม 81 มาตรา ส่งสภาพิจารณาวันนี้ - bangkokbiznews",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "c938ae730a75282b",
-        "label": "ลูกแก้วคริสตัลหนัก 5.6 ตัน จะส่องสว่างไทม์สแควร์เพื่อต้อนรับปีใหม่ 2027 - Vietna",
+        "id": "bfbe4ee706452498",
+        "label": "กรอบกฎหมายสำหรับการควบคุมผลิตภัณฑ์ยาสูบและนิโคติน - Vietnam.vn",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "500a45ab1e22f63f",
-        "label": "หิมะตกหนักรอบ 10 ปีถล่มแคชเมียร์ ดับอย่างน้อย 12 คน หมู่บ้านถูกตัดขาด-ไฟฟ้าดับ -",
+        "id": "9bc41edcf00a25f7",
+        "label": "มุ่งเน้นการแก้ไขปัญหาที่ค้างอยู่และเร่งดำเนินการตามโครงการนำร่องการสร้างด่านชายแ",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "7582a64fa5fda08e",
-        "label": "Araku Regional Coffee Research Station to celebrate Golden Jubilee Summit on Dec",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "3247793273c75055",
-        "label": "What was some of the biggest news in B . C . in 2026 ?",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "6e4fad438e2123f4",
-        "label": "The myth of unanimity : What Ghanaians actually think about the Anti - LGBTQ+ Bi",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "f76ddeaf753eabfe",
-        "label": "Column : The fraught year ahead for the US , world at the end of an era",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "3c7fe3a86ef48a6d",
-        "label": "Trump hails precision strike on Cuba a success",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "c0eeddcc24e27bca",
-        "label": "Pubs drop Jeremy Clarkson Hawkstone beer as sales double",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "37a655a17d3fa392",
-        "label": "Economic liberty is key to Michigan and America future – Mackinac Center",
-        "category": "economy",
-        "region": "GLOBAL",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "7998aa4757501d6d",
-        "label": "The AI race to where ?",
-        "category": "economy",
-        "region": "GLOBAL",
+        "id": "b9a324ce39d76614",
+        "label": "แนวโน้มราคาทองคำ ปกใหม่ 28 - InterGold",
+        "category": "general",
+        "region": "TH",
         "credibility_score": 65.0
       }
     ],
     "edges": [
       {
-        "source": "86927aa3d9988afa",
-        "target": "083e869391c55cbb",
-        "weight": 0.849,
-        "reason": "Semantic similarity (0.85)"
-      },
-      {
-        "source": "aa1b5f8143bb5033",
-        "target": "cb61422e79684f9a",
-        "weight": 0.731,
-        "reason": "Shared entities: Russia, Ukraine"
-      },
-      {
-        "source": "aa1b5f8143bb5033",
-        "target": "7e2d3014fd199d73",
-        "weight": 0.6,
-        "reason": "Shared entities: Russia"
-      },
-      {
         "source": "3f73da3aab01ebd2",
-        "target": "4da4d0402fccada5",
-        "weight": 0.725,
-        "reason": "Shared entities: Radomir, Serbia"
+        "target": "e92500aa9c9c92be",
+        "weight": 0.837,
+        "reason": "Shared entities: Serbia"
+      },
+      {
+        "source": "c6caf96f59b1a341",
+        "target": "e986c20bd5d1efc5",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
       },
       {
         "source": "c6caf96f59b1a341",
         "target": "92db21199a7e72aa",
-        "weight": 0.695,
-        "reason": "Semantic similarity (0.69)"
-      },
-      {
-        "source": "4dce5960e0102786",
-        "target": "3a0487c3581876ee",
-        "weight": 0.795,
-        "reason": "Shared entities: Japan"
-      },
-      {
-        "source": "bb28e622952efd44",
-        "target": "d2fa040d7f5f4e60",
-        "weight": 0.667,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "bb28e622952efd44",
-        "target": "1f81932e5ea6ea90",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "bb28e622952efd44",
-        "target": "114c0b44caa623d9",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "bb28e622952efd44",
-        "target": "a37680b33aecd0d7",
-        "weight": 0.612,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "bb28e622952efd44",
-        "target": "d7a0891be442b554",
-        "weight": 0.646,
+        "weight": 0.653,
         "reason": "Semantic similarity (0.65)"
       },
       {
-        "source": "bb28e622952efd44",
-        "target": "30190875f6ea2608",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "source": "4dce5960e0102786",
+        "target": "a6db5a2b5e77c712",
+        "weight": 0.818,
+        "reason": "Shared entities: Japan"
       },
       {
-        "source": "bb28e622952efd44",
-        "target": "3c7fe3a86ef48a6d",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "source": "80787b264e9098e9",
+        "target": "a56662c5289ea6a8",
+        "weight": 0.606,
+        "reason": "Shared entities: Hasina"
       },
       {
         "source": "6263e927d1d273a5",
-        "target": "3c7fe3a86ef48a6d",
+        "target": "17aa35faa2ecd568",
+        "weight": 0.563,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "6263e927d1d273a5",
+        "target": "29ceed9d1b5cd6c6",
         "weight": 0.6,
-        "reason": "Shared entities: Trump"
+        "reason": "Shared entities: China, Trump"
       },
       {
-        "source": "95e5a8ce6988ea7e",
-        "target": "8802cf0e55281ef4",
-        "weight": 0.61,
-        "reason": "Shared entities: Organisers, Tiakola"
+        "source": "aa1b5f8143bb5033",
+        "target": "16da0f0675fc8464",
+        "weight": 0.52,
+        "reason": "Semantic similarity (0.52)"
       },
       {
-        "source": "f47567dab1f9744c",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.511,
-        "reason": "Semantic similarity (0.51)"
+        "source": "aa1b5f8143bb5033",
+        "target": "0fb09acc143462f5",
+        "weight": 0.6,
+        "reason": "Shared entities: Ukraine"
       },
       {
-        "source": "d2fa040d7f5f4e60",
-        "target": "1f81932e5ea6ea90",
-        "weight": 0.69,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "d2fa040d7f5f4e60",
-        "target": "114c0b44caa623d9",
-        "weight": 0.69,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "d2fa040d7f5f4e60",
-        "target": "a37680b33aecd0d7",
-        "weight": 0.651,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "d2fa040d7f5f4e60",
-        "target": "d7a0891be442b554",
-        "weight": 0.609,
-        "reason": "Semantic similarity (0.61)"
-      },
-      {
-        "source": "d2fa040d7f5f4e60",
-        "target": "30190875f6ea2608",
-        "weight": 0.614,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "d2fa040d7f5f4e60",
-        "target": "3c7fe3a86ef48a6d",
-        "weight": 0.611,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "cb61422e79684f9a",
-        "target": "7e2d3014fd199d73",
-        "weight": 0.666,
+        "source": "aa1b5f8143bb5033",
+        "target": "29ceed9d1b5cd6c6",
+        "weight": 0.6,
         "reason": "Shared entities: Russia"
       },
       {
-        "source": "1f81932e5ea6ea90",
-        "target": "114c0b44caa623d9",
-        "weight": 1.0,
-        "reason": "Shared entities: Catherine Connolly, Cuba"
-      },
-      {
-        "source": "1f81932e5ea6ea90",
-        "target": "a37680b33aecd0d7",
-        "weight": 0.628,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "1f81932e5ea6ea90",
-        "target": "d7a0891be442b554",
-        "weight": 0.521,
-        "reason": "Semantic similarity (0.52)"
-      },
-      {
-        "source": "1f81932e5ea6ea90",
-        "target": "30190875f6ea2608",
+        "source": "bb28e622952efd44",
+        "target": "29ceed9d1b5cd6c6",
         "weight": 0.6,
         "reason": "Shared entities: Cuba"
       },
       {
-        "source": "1f81932e5ea6ea90",
-        "target": "3c7fe3a86ef48a6d",
+        "source": "bb28e622952efd44",
+        "target": "debb8e6989f1686e",
+        "weight": 0.554,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "e986c20bd5d1efc5",
+        "target": "92db21199a7e72aa",
+        "weight": 0.555,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "e986c20bd5d1efc5",
+        "target": "3ef9c274f71d4cf0",
+        "weight": 0.603,
+        "reason": "Semantic similarity (0.60)"
+      },
+      {
+        "source": "4a0095544ef7f406",
+        "target": "29ceed9d1b5cd6c6",
         "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "reason": "Shared entities: Iran"
       },
       {
-        "source": "114c0b44caa623d9",
-        "target": "a37680b33aecd0d7",
-        "weight": 0.628,
-        "reason": "Shared entities: Cuba"
+        "source": "40fc888e4115d2c8",
+        "target": "0fcc475fa868b613",
+        "weight": 0.655,
+        "reason": "Semantic similarity (0.65)"
       },
       {
-        "source": "114c0b44caa623d9",
-        "target": "d7a0891be442b554",
-        "weight": 0.521,
-        "reason": "Semantic similarity (0.52)"
-      },
-      {
-        "source": "114c0b44caa623d9",
-        "target": "30190875f6ea2608",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "114c0b44caa623d9",
-        "target": "3c7fe3a86ef48a6d",
-        "weight": 0.6,
-        "reason": "Shared entities: Cuba"
-      },
-      {
-        "source": "a37680b33aecd0d7",
-        "target": "d7a0891be442b554",
+        "source": "40fc888e4115d2c8",
+        "target": "e9520ead2bbfd1db",
         "weight": 0.675,
-        "reason": "Semantic similarity (0.67)"
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "a37680b33aecd0d7",
-        "target": "30190875f6ea2608",
-        "weight": 0.643,
-        "reason": "Shared entities: Cuba"
+        "source": "40fc888e4115d2c8",
+        "target": "3a31f7f4af838cf5",
+        "weight": 0.725,
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "a37680b33aecd0d7",
-        "target": "3c7fe3a86ef48a6d",
+        "source": "40fc888e4115d2c8",
+        "target": "1d55cc1ed680379a",
         "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "4da4d0402fccada5",
-        "target": "d1465601b3fdebc0",
+        "source": "40fc888e4115d2c8",
+        "target": "04bd7ecde075911a",
         "weight": 0.6,
-        "reason": "Shared entities: Euronews"
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "40fc888e4115d2c8",
+        "target": "debb8e6989f1686e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "40fc888e4115d2c8",
+        "target": "30e3f9808dbd4bfa",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "40fc888e4115d2c8",
+        "target": "d29b33376fe66947",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "a56662c5289ea6a8",
+        "target": "1d55cc1ed680379a",
+        "weight": 0.659,
+        "reason": "Semantic similarity (0.66)"
       },
       {
         "source": "92db21199a7e72aa",
-        "target": "89c6cdd469a0bdf3",
+        "target": "3ef9c274f71d4cf0",
+        "weight": 0.555,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "92db21199a7e72aa",
+        "target": "f5bf0ccdc457d4b4",
         "weight": 0.6,
         "reason": "Shared entities: Israel"
       },
       {
-        "source": "92db21199a7e72aa",
-        "target": "d1465601b3fdebc0",
+        "source": "0fcc475fa868b613",
+        "target": "e9520ead2bbfd1db",
+        "weight": 0.62,
+        "reason": "Shared entities: Thaipost"
+      },
+      {
+        "source": "0fcc475fa868b613",
+        "target": "3a31f7f4af838cf5",
         "weight": 0.6,
-        "reason": "Shared entities: Bloomberg"
+        "reason": "Shared entities: Thaipost"
       },
       {
-        "source": "d7a0891be442b554",
-        "target": "e0bb6e67e1c03e60",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "d7a0891be442b554",
-        "target": "30190875f6ea2608",
-        "weight": 0.588,
-        "reason": "Semantic similarity (0.59)"
-      },
-      {
-        "source": "d7a0891be442b554",
-        "target": "c5e5c9b136531d21",
-        "weight": 0.6,
-        "reason": "Shared entities: Matichon Online, Thairath"
-      },
-      {
-        "source": "d7a0891be442b554",
-        "target": "f9115de1eceaf04d",
+        "source": "0fcc475fa868b613",
+        "target": "5e1e19171429ab10",
         "weight": 0.6,
         "reason": "Shared entities: Matichon Online"
       },
       {
-        "source": "d7a0891be442b554",
-        "target": "a0db3683148bef99",
+        "source": "e9520ead2bbfd1db",
+        "target": "3a31f7f4af838cf5",
+        "weight": 0.817,
+        "reason": "Shared entities: Thaipost, Thairath"
+      },
+      {
+        "source": "e9520ead2bbfd1db",
+        "target": "1d55cc1ed680379a",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "d7a0891be442b554",
-        "target": "500a45ab1e22f63f",
+        "source": "e9520ead2bbfd1db",
+        "target": "04bd7ecde075911a",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "66269a1b12424999",
-        "target": "e0bb6e67e1c03e60",
-        "weight": 0.737,
-        "reason": "Semantic similarity (0.74)"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "c5e5c9b136531d21",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "f9115de1eceaf04d",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "6034b623fffa3ae4",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "9fa19fa6cacd77b6",
-        "weight": 0.607,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "911a70059af3a417",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "a0db3683148bef99",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "c938ae730a75282b",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "66269a1b12424999",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "e0bb6e67e1c03e60",
-        "target": "c5e5c9b136531d21",
+        "source": "e9520ead2bbfd1db",
+        "target": "debb8e6989f1686e",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "e0bb6e67e1c03e60",
-        "target": "9fa19fa6cacd77b6",
-        "weight": 0.585,
-        "reason": "Semantic similarity (0.58)"
-      },
-      {
-        "source": "e0bb6e67e1c03e60",
-        "target": "a0db3683148bef99",
+        "source": "e9520ead2bbfd1db",
+        "target": "30e3f9808dbd4bfa",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "e0bb6e67e1c03e60",
-        "target": "500a45ab1e22f63f",
+        "source": "e9520ead2bbfd1db",
+        "target": "5e1e19171429ab10",
+        "weight": 0.56,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "e9520ead2bbfd1db",
+        "target": "d29b33376fe66947",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "30190875f6ea2608",
-        "target": "3c7fe3a86ef48a6d",
+        "source": "e9520ead2bbfd1db",
+        "target": "ee920921dc3353b5",
+        "weight": 0.519,
+        "reason": "Semantic similarity (0.52)"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "1d55cc1ed680379a",
         "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "8802cf0e55281ef4",
-        "target": "569c101343000ef9",
-        "weight": 0.613,
-        "reason": "Semantic similarity (0.61)"
-      },
-      {
-        "source": "d1465601b3fdebc0",
-        "target": "3247793273c75055",
-        "weight": 0.62,
-        "reason": "Semantic similarity (0.62)"
-      },
-      {
-        "source": "c5e5c9b136531d21",
-        "target": "f9115de1eceaf04d",
+        "source": "3a31f7f4af838cf5",
+        "target": "17aa35faa2ecd568",
         "weight": 0.6,
-        "reason": "Shared entities: Matichon Online, Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "c5e5c9b136531d21",
-        "target": "6034b623fffa3ae4",
+        "source": "3a31f7f4af838cf5",
+        "target": "04bd7ecde075911a",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "debb8e6989f1686e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "30e3f9808dbd4bfa",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "d29b33376fe66947",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "66269a1b12424999",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "ee920921dc3353b5",
+        "weight": 0.537,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "21f59257939edc9b",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3a31f7f4af838cf5",
+        "target": "b9a324ce39d76614",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "1d55cc1ed680379a",
+        "target": "04bd7ecde075911a",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "1d55cc1ed680379a",
+        "target": "debb8e6989f1686e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "1d55cc1ed680379a",
+        "target": "30e3f9808dbd4bfa",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "1d55cc1ed680379a",
+        "target": "d29b33376fe66947",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "1d55cc1ed680379a",
+        "target": "66269a1b12424999",
+        "weight": 0.6,
+        "reason": "Shared entities: TNN Thailand"
+      },
+      {
+        "source": "17aa35faa2ecd568",
+        "target": "04bd7ecde075911a",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "17aa35faa2ecd568",
+        "target": "debb8e6989f1686e",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "c5e5c9b136531d21",
-        "target": "9fa19fa6cacd77b6",
+        "source": "17aa35faa2ecd568",
+        "target": "5e1e19171429ab10",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "c5e5c9b136531d21",
-        "target": "911a70059af3a417",
+        "source": "17aa35faa2ecd568",
+        "target": "d29b33376fe66947",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "c5e5c9b136531d21",
-        "target": "a0db3683148bef99",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS, Thairath"
-      },
-      {
-        "source": "c5e5c9b136531d21",
-        "target": "c938ae730a75282b",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "c5e5c9b136531d21",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS, Thairath"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "6034b623fffa3ae4",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "9fa19fa6cacd77b6",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "911a70059af3a417",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "a0db3683148bef99",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "c938ae730a75282b",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "f9115de1eceaf04d",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.6,
-        "reason": "Shared entities: BBC, Thai PBS"
-      },
-      {
-        "source": "6034b623fffa3ae4",
-        "target": "9fa19fa6cacd77b6",
+        "source": "17aa35faa2ecd568",
+        "target": "66269a1b12424999",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY, Thai PBS"
       },
       {
-        "source": "6034b623fffa3ae4",
-        "target": "911a70059af3a417",
+        "source": "17aa35faa2ecd568",
+        "target": "21f59257939edc9b",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "17aa35faa2ecd568",
+        "target": "b9a324ce39d76614",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "faae71a8c830bf38",
+        "target": "04bd7ecde075911a",
+        "weight": 0.596,
+        "reason": "Semantic similarity (0.60)"
+      },
+      {
+        "source": "faae71a8c830bf38",
+        "target": "21f59257939edc9b",
+        "weight": 0.6,
+        "reason": "Shared entities: Investing"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "debb8e6989f1686e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "30e3f9808dbd4bfa",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "d29b33376fe66947",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "66269a1b12424999",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "21f59257939edc9b",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "04bd7ecde075911a",
+        "target": "b9a324ce39d76614",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "16da0f0675fc8464",
+        "target": "0fb09acc143462f5",
+        "weight": 0.564,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "16da0f0675fc8464",
+        "target": "4a125e68fdf137d5",
+        "weight": 0.6,
+        "reason": "Shared entities: Putin"
+      },
+      {
+        "source": "0fb09acc143462f5",
+        "target": "29ceed9d1b5cd6c6",
+        "weight": 0.522,
+        "reason": "Semantic similarity (0.52)"
+      },
+      {
+        "source": "29ceed9d1b5cd6c6",
+        "target": "debb8e6989f1686e",
+        "weight": 0.501,
+        "reason": "Semantic similarity (0.50)"
+      },
+      {
+        "source": "f94999b967657706",
+        "target": "665247d678ce1aec",
+        "weight": 0.6,
+        "reason": "Shared entities: Google News"
+      },
+      {
+        "source": "debb8e6989f1686e",
+        "target": "30e3f9808dbd4bfa",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "debb8e6989f1686e",
+        "target": "5e1e19171429ab10",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "6034b623fffa3ae4",
-        "target": "a0db3683148bef99",
+        "source": "debb8e6989f1686e",
+        "target": "d29b33376fe66947",
         "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "6034b623fffa3ae4",
-        "target": "c938ae730a75282b",
+        "source": "debb8e6989f1686e",
+        "target": "66269a1b12424999",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "6034b623fffa3ae4",
-        "target": "500a45ab1e22f63f",
+        "source": "30e3f9808dbd4bfa",
+        "target": "d29b33376fe66947",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "30e3f9808dbd4bfa",
+        "target": "b9a324ce39d76614",
+        "weight": 0.6,
+        "reason": "Shared entities: Sanook"
+      },
+      {
+        "source": "5e1e19171429ab10",
+        "target": "66269a1b12424999",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "9fa19fa6cacd77b6",
-        "target": "911a70059af3a417",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "source": "5e1e19171429ab10",
+        "target": "9bc41edcf00a25f7",
+        "weight": 0.518,
+        "reason": "Semantic similarity (0.52)"
       },
       {
-        "source": "9fa19fa6cacd77b6",
-        "target": "a0db3683148bef99",
+        "source": "d29b33376fe66947",
+        "target": "66269a1b12424999",
         "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "9fa19fa6cacd77b6",
-        "target": "c938ae730a75282b",
+        "source": "d29b33376fe66947",
+        "target": "21f59257939edc9b",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "9fa19fa6cacd77b6",
-        "target": "500a45ab1e22f63f",
+        "source": "d29b33376fe66947",
+        "target": "b9a324ce39d76614",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "911a70059af3a417",
-        "target": "a0db3683148bef99",
+        "source": "66269a1b12424999",
+        "target": "21f59257939edc9b",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "911a70059af3a417",
-        "target": "c938ae730a75282b",
+        "source": "66269a1b12424999",
+        "target": "b9a324ce39d76614",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "911a70059af3a417",
-        "target": "500a45ab1e22f63f",
+        "source": "21f59257939edc9b",
+        "target": "b9a324ce39d76614",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "a0db3683148bef99",
-        "target": "c938ae730a75282b",
+        "source": "bfbe4ee706452498",
+        "target": "9bc41edcf00a25f7",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "a0db3683148bef99",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS, Thairath"
-      },
-      {
-        "source": "c938ae730a75282b",
-        "target": "500a45ab1e22f63f",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: Vietnam"
       }
     ]
   },
   "mode2_cause_effect": {
     "nodes": [
-      {
-        "id": "86927aa3d9988afa",
-        "label": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bang",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "aa1b5f8143bb5033",
-        "label": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missil",
-        "category": "politics",
-        "region": "EU"
-      },
       {
         "id": "3f73da3aab01ebd2",
         "label": "Serbia's student-led movement declares victory in presidential election",
@@ -912,13 +894,13 @@
       },
       {
         "id": "4dce5960e0102786",
-        "label": "Japan executes man who stabbed 19 people in a care home",
+        "label": "Japan executes man who stabbed 19 people to death in a care home",
         "category": "politics",
         "region": "EU"
       },
       {
-        "id": "bb28e622952efd44",
-        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "id": "80787b264e9098e9",
+        "label": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
         "category": "politics",
         "region": "EU"
       },
@@ -931,6 +913,12 @@
       {
         "id": "c324f4808337d4d9",
         "label": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "aa1b5f8143bb5033",
+        "label": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missil",
         "category": "politics",
         "region": "EU"
       },
@@ -949,6 +937,12 @@
       {
         "id": "f47567dab1f9744c",
         "label": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "bb28e622952efd44",
+        "label": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "category": "politics",
         "region": "EU"
       },
