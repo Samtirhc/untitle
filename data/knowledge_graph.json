@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-31T15:42:14.557532+00:00",
+  "generated_at": "2027-01-01T00:44:36.207379+00:00",
   "mode1_topic_entity": {
     "nodes": [
       {
+        "id": "e683747af9ea2d33",
+        "label": "Trump says US working to get stranded Americans out of Cuba",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 87.5
+      },
+      {
+        "id": "ada96f44d1c571ea",
+        "label": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 87.5
+      },
+      {
         "id": "4ac98e53006750fd",
-        "label": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "label": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite c",
         "category": "politics",
         "region": "EU",
         "credibility_score": 87.5
@@ -17,22 +31,8 @@
         "credibility_score": 87.5
       },
       {
-        "id": "26086b128fc0d05d",
-        "label": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
-      {
         "id": "8bea8b8d3f09a65d",
         "label": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
-      {
-        "id": "2ab9f93400bc54ef",
-        "label": "Bishop says more than 30 Christians beheaded in Mozambique",
         "category": "politics",
         "region": "EU",
         "credibility_score": 87.5
@@ -45,8 +45,15 @@
         "credibility_score": 87.5
       },
       {
-        "id": "ada96f44d1c571ea",
-        "label": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "id": "15372f75db46864e",
+        "label": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "7f0306afe8793d1c",
+        "label": "'The toughest year for Cubans' - BBC reports from Havana",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -59,8 +66,15 @@
         "credibility_score": 80.0
       },
       {
-        "id": "3461cff3f5e5c450",
-        "label": "Cubans tell BBC in Havana they want lives to improve but question whether US str",
+        "id": "11e47b53d3cb96ba",
+        "label": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "26086b128fc0d05d",
+        "label": "Tour bus crashes in Turkey, killing 23 and injuring 25",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -101,20 +115,6 @@
         "credibility_score": 80.0
       },
       {
-        "id": "0ff38052c510a717",
-        "label": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "e8a826c17cd72eb7",
-        "label": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
         "id": "a1dfd0cc104b248b",
         "label": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
         "category": "economy",
@@ -122,36 +122,29 @@
         "credibility_score": 80.0
       },
       {
-        "id": "b2b321e149bd31de",
-        "label": "Household energy bills forecast to fall in spring - but by just 1%",
-        "category": "economy",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "4e639be27f944fb5",
-        "label": "Bet365 boss gets £276m payout but profits fall",
-        "category": "economy",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "0579597d382d6fc4",
-        "label": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights ",
-        "category": "economy",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
         "id": "1818922452ca0c33",
-        "label": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisone",
+        "label": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more priso",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "f7fa08372c8e3210",
+        "label": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
-        "id": "2b113a237e5b59f6",
-        "label": "At least 23 killed after tourist bus plunges off cliff in Turkey - NBC News",
+        "id": "90684859237a2162",
+        "label": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead - The New ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 72.5
+      },
+      {
+        "id": "0c8289af258aa267",
+        "label": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in ",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
@@ -164,106 +157,141 @@
         "credibility_score": 72.5
       },
       {
-        "id": "2b75f42ca6b536d2",
-        "label": "Mozambique confirms attacks on \"religious communities\" after reported beheadings",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 72.5
-      },
-      {
-        "id": "394408f0509c4c49",
-        "label": "หมอชิตแน่น! ก่อนหยุดยาวปีใหม่ บขส.เปิดยอด 30 ธ.ค.69 ผู้โดยสารทะลุ1.36 แสนคน - ผู",
+        "id": "c0ad56a50fc2e0ff",
+        "label": "ทรัมป์เผย สหรัฐฯ กำลังเร่งช่วยชาวอเมริกันที่ตกค้างในคิวบา - Thairath.co.th",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "d12392e57cff5290",
-        "label": "โฆษกตร. นำทีมส่งความสุข ความปลอดภัย พร้อมดูแล 414 จุดเคานต์ดาวน์ - มติชนออนไลน์",
+        "id": "fa8c4deb1661449a",
+        "label": "'ผบ.ทบ.' เยี่ยม ทหารชายแดนอีสาน ส่งท้ายปีเก่า ขอบคุณที่เสียสละ ยืนหยัดปกป้องอธิป",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "59961aaa39c48f74",
-        "label": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuter",
+        "id": "91a75102913bf730",
+        "label": "กทม. ประกาศย้ำ ห้ามจุดพลุ-บั้งไฟ-ตะไล-โคมลอย ฝ่าฝืนมีโทษทั้งจำและปรับ - Thairath",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 72.5
+      },
+      {
+        "id": "c9f55c150844262d",
+        "label": "\"พลอยลดา\" ปัดเอี่ยวเว็บพนัน-ไม่รู้ที่อยู่ \"จิมมี่\" อ้างติดต่อล่าสุดช่วงเดือนก่อน",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 72.5
+      },
+      {
+        "id": "553ac4399450fb49",
+        "label": "ทั่วโลกต้อนรับปี 2027 ด้วยพลุดอกไม้ไฟ และความหวังแห่งสันติภาพ - Thairath.co.th",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 72.5
+      },
+      {
+        "id": "6d7ff998b61d1da5",
+        "label": "สรุปราคาทองคำ 31 ธ.ค.2569 ปิดตลาด ผันผวน 35 ครั้ง บวก 250 บาท - Thai PBS",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "60c125908d2fddec",
+        "label": "ราคาน้ำมันวันนี้ 1 มกราคม 2570 อัปเดตล่าสุด น้ำมัน \"เบนซิน-ดีเซล\" ลิตรละกี่บาท -",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "70a0542c710541b0",
+        "label": "ราคา Bitcoin ปรับขึ้นเผชิญบททดสอบที่ 51,600 ดอลลาร์ หลังได้ข้อประนีประนอมเรื่องค",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "b035bc154a6d0c5a",
+        "label": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address -",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "90684859237a2162",
-        "label": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead - The New ",
+        "id": "f0e015679dcea904",
+        "label": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britai",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "3e584c47c124a4ac",
-        "label": "Commander-in-Chief Drapatyi: We enter 2027 without illusions, but Ukraine has th",
+        "id": "6667398bcbeea8eb",
+        "label": "In Greece, efforts grow to revive the craft of traditional wooden boat-building ",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "41384a386d4dce09",
-        "label": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+        "id": "03666514f60ee3f3",
+        "label": "Prominent drug trafficker on the run after court blunder forces his release from",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "13395fed0410d07f",
-        "label": "First nations welcome in 2027 as world celebrates a new year - WMTW",
+        "id": "7d0fb372985af705",
+        "label": "Military plane crashes into building in Ecuador, killing at least 2 airmen - CBS",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "b44717750c26e296",
-        "label": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The N",
+        "id": "3a8b5a957b5cd5d0",
+        "label": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC Ne",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "51be93d646d77fd1",
-        "label": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' ",
+        "id": "05d47de65ff2ba6e",
+        "label": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan rem",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "56f065f570ab9606",
+        "label": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation - Reuters",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "7f22a6bc77bf5df7",
+        "label": "Putin Forced to Make Humiliating Admission in NYE Address - The Daily Beast",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
         "id": "0ed21b206abe693c",
-        "label": "The Year When Ukraine Went Back on the Offensive - The New York Times",
+        "label": "Inside Ukraine’s Largest Counteroffensive of the Year - The New York Times",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "8e5f10bcf8055fa8",
-        "label": "Netanyahu denies knowing about any Cuban threat to the US or briefing Trump on i",
-        "category": "politics",
-        "region": "US",
+        "id": "b7d92cc380936c87",
+        "label": "สภาพอากาศวันนี้ หลายพื้นที่อุ่นขึ้น เตรียมรับลมหนาวระลอกใหม่ 2-5 ม.ค. - pptvhd36",
+        "category": "general",
+        "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "ae11cf436a4af5b7",
-        "label": "China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "2a9f9ca502d15724",
-        "label": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border ",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "c9f55c150844262d",
-        "label": "\"พลอยลดา\" ปัดเอี่ยวเว็บพนัน-ไม่รู้ที่อยู่ \"จิมมี่\" อ้างติดต่อล่าสุดช่วงเดือนก่อน",
+        "id": "3069483a07cb4ce6",
+        "label": "ส่องเวทีเคานต์ดาวน์ 'เซ็นทรัลเวิลด์' มิวสิคเฟสติวัล T-POP ร้อนแรงกระหึ่มโลก - ba",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
@@ -276,78 +304,50 @@
         "credibility_score": 65.0
       },
       {
-        "id": "4788f399b75ae1cc",
-        "label": "กรมอุตุฯ ชี้ไทยตอนบนอุ่นขึ้น 1-3 องศาฯ เตือนหมอกหนา-ฝุ่นสะสม ก่อนหนาวระลอกใหม่ 2",
+        "id": "512dbd691b14359d",
+        "label": "พุทธศาสนิกชนร่วมพิธี สวดมนต์ข้ามปี ‘วัดใหญ่ชัยมงคล’ เสริมสิริมงคลรับปีใหม่ - Mat",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "bb923f33c3e88917",
-        "label": "เคานต์ดาวน์ “ไอคอนสยาม” คึกคัก นักท่องเที่ยวไทย-ต่างชาติแห่ ร่วมฉลองส่งท้ายปี - ",
+        "id": "deb30f147c46c210",
+        "label": "\"รฟม.\" กำชับคืนเคานต์ดาวน์ จัด \"ขบวนรถเสริม\" รถไฟฟ้า MRT ให้พอ เฝ้าระวังดูแลความ",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "7b452242a69ed892",
-        "label": "อวยพรส่งท้ายปี 2569 ส่งต่อความสุข ต้อนรับปีใหม่ 2570 - TrueID",
+        "id": "b2bdb87d32f76caf",
+        "label": "บัวไม่ให้ช้ำ น้ำไม่ให้ขุ่น - Thaipost.net",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "3e444e6fc2277257",
-        "label": "สวดมนต์ข้ามปี 2570 ออนไลน์ เปิดลิงก์รวมบทสวดมนต์ กรมการศาสนา - thansettakij",
+        "id": "d35ad4c57b8787d2",
+        "label": "ราคาน้ำมัน WTI 31/12/69 พุ่ง 5.91% ปิด 80.87 ดอลลาร์ รับข่าวทรัมป์จ่อโจมตีอิหร่า",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "d0863b49b05f6e58",
-        "label": "‘พล.ต.ท.นิธิธร’ บินโดรนสำรวจจราจรปีใหม่ เตือนขับเร็วสาเหตุหลักอุบัติเหตุ สั่งเข้",
+        "id": "89afae5c0b003a71",
+        "label": "ด่วน! หิมะถล่มในแคชเมียร์ ดับแล้วอย่างน้อย 65 - Matichon Online",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "c8fdb1551df575a6",
-        "label": "กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น PM2.5 พุ่งแตะระดับสีแดง อีก 49 ",
+        "id": "2b077c1a141c3257",
+        "label": "“สี จิ้นผิง” กล่าวสุนทรพจน์-อวยพรปีใหม่ 2027 ประมวลความก้าวหน้า ความท้าทาย และบท",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "65ccbebbb9479f40",
-        "label": "สำนักงานบริหารการบินสหรัฐฯ ประกาศยกเลิกคำสั่งห้ามสายการบินของสหรัฐฯ บินผ่านน่านฟ",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "522b3f0b15a578ee",
-        "label": "หิมะถล่มฝังหมู่บ้านในแคชเมียร์ คาดเสียชีวิตราว 60 คน - Thairath.co.th",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "cd89178fcf4b3491",
-        "label": "รัสเซีย-ยูเครน เริ่มหยุดยิง 48 ชม. รอบสอง หลังถล่มเดือดก่อนแลกเชลยศึกอีก 700 คน ",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "a34c788c9add1992",
-        "label": "นิวยอร์กคุมเข้มความปลอดภัยงานเคาท์ดาวน์ 2027 - TNN Thailand",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "6d7ff998b61d1da5",
-        "label": "สรุปราคาทองคำ 31 ธ.ค.2569 ปิดตลาด ผันผวน 35 ครั้ง บวก 250 บาท - Thai PBS",
+        "id": "8847b277db300c3d",
+        "label": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย - RYT9",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
@@ -355,16 +355,70 @@
     ],
     "edges": [
       {
+        "source": "e683747af9ea2d33",
+        "target": "d67f178c42aef0d9",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "e683747af9ea2d33",
+        "target": "15372f75db46864e",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "e683747af9ea2d33",
+        "target": "8dd6e856996f492c",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "e683747af9ea2d33",
+        "target": "c0ad56a50fc2e0ff",
+        "weight": 0.719,
+        "reason": "Semantic similarity (0.72)"
+      },
+      {
+        "source": "e683747af9ea2d33",
+        "target": "3a8b5a957b5cd5d0",
+        "weight": 0.617,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "e683747af9ea2d33",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "ada96f44d1c571ea",
+        "target": "90684859237a2162",
+        "weight": 0.667,
+        "reason": "Shared entities: Kashmir"
+      },
+      {
+        "source": "ada96f44d1c571ea",
+        "target": "89afae5c0b003a71",
+        "weight": 0.536,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
         "source": "4ac98e53006750fd",
         "target": "1818922452ca0c33",
-        "weight": 0.682,
+        "weight": 0.776,
         "reason": "Shared entities: Russia, Ukraine"
       },
       {
         "source": "4ac98e53006750fd",
-        "target": "3e584c47c124a4ac",
+        "target": "0c8289af258aa267",
+        "weight": 0.608,
+        "reason": "Semantic similarity (0.61)"
+      },
+      {
+        "source": "4ac98e53006750fd",
+        "target": "f0e015679dcea904",
         "weight": 0.6,
-        "reason": "Shared entities: Russia, Russian, Ukraine"
+        "reason": "Shared entities: Ukraine"
       },
       {
         "source": "d67f178c42aef0d9",
@@ -374,551 +428,785 @@
       },
       {
         "source": "d67f178c42aef0d9",
+        "target": "15372f75db46864e",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "d67f178c42aef0d9",
         "target": "8dd6e856996f492c",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
       },
       {
         "source": "d67f178c42aef0d9",
-        "target": "59961aaa39c48f74",
+        "target": "3a8b5a957b5cd5d0",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
       },
       {
         "source": "d67f178c42aef0d9",
-        "target": "8e5f10bcf8055fa8",
+        "target": "05d47de65ff2ba6e",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "26086b128fc0d05d",
-        "target": "2b113a237e5b59f6",
-        "weight": 0.754,
-        "reason": "Shared entities: Turkey"
       },
       {
         "source": "8bea8b8d3f09a65d",
         "target": "664f057df0e4338f",
-        "weight": 0.862,
+        "weight": 0.834,
         "reason": "Shared entities: Jazeera, Sudan"
       },
       {
-        "source": "8bea8b8d3f09a65d",
-        "target": "2a9f9ca502d15724",
-        "weight": 0.6,
-        "reason": "Shared entities: Sudan"
-      },
-      {
-        "source": "2ab9f93400bc54ef",
-        "target": "2b75f42ca6b536d2",
-        "weight": 0.851,
-        "reason": "Shared entities: Christians"
-      },
-      {
-        "source": "ada96f44d1c571ea",
-        "target": "90684859237a2162",
-        "weight": 0.648,
-        "reason": "Shared entities: Kashmir"
-      },
-      {
-        "source": "ada96f44d1c571ea",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.529,
-        "reason": "Semantic similarity (0.53)"
-      },
-      {
-        "source": "8dd6e856996f492c",
-        "target": "59961aaa39c48f74",
+        "source": "15372f75db46864e",
+        "target": "8dd6e856996f492c",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
       },
       {
-        "source": "8dd6e856996f492c",
-        "target": "8e5f10bcf8055fa8",
+        "source": "15372f75db46864e",
+        "target": "3a8b5a957b5cd5d0",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
       },
       {
-        "source": "3461cff3f5e5c450",
-        "target": "e8a826c17cd72eb7",
+        "source": "15372f75db46864e",
+        "target": "05d47de65ff2ba6e",
         "weight": 0.6,
-        "reason": "Shared entities: Cuba, Havana"
+        "reason": "Shared entities: China, Trump"
       },
       {
-        "source": "3461cff3f5e5c450",
-        "target": "65ccbebbb9479f40",
+        "source": "7f0306afe8793d1c",
+        "target": "c0ad56a50fc2e0ff",
         "weight": 0.6,
         "reason": "Shared entities: BBC"
       },
       {
-        "source": "1818922452ca0c33",
-        "target": "3e584c47c124a4ac",
-        "weight": 0.6,
-        "reason": "Shared entities: Russia, Ukraine"
-      },
-      {
-        "source": "1818922452ca0c33",
-        "target": "0ed21b206abe693c",
-        "weight": 0.513,
-        "reason": "Semantic similarity (0.51)"
-      },
-      {
-        "source": "1818922452ca0c33",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.61,
-        "reason": "Semantic similarity (0.61)"
-      },
-      {
-        "source": "2b113a237e5b59f6",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.504,
-        "reason": "Semantic similarity (0.50)"
-      },
-      {
-        "source": "664f057df0e4338f",
-        "target": "2a9f9ca502d15724",
-        "weight": 0.6,
-        "reason": "Shared entities: Sudan"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "d12392e57cff5290",
-        "weight": 0.657,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "a1d044d76bacdedc",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "4788f399b75ae1cc",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "bb923f33c3e88917",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "d0863b49b05f6e58",
-        "weight": 0.543,
-        "reason": "Semantic similarity (0.54)"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "65ccbebbb9479f40",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "394408f0509c4c49",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "a1d044d76bacdedc",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "4788f399b75ae1cc",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "bb923f33c3e88917",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "7b452242a69ed892",
-        "weight": 0.536,
-        "reason": "Semantic similarity (0.54)"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "65ccbebbb9479f40",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "d12392e57cff5290",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "59961aaa39c48f74",
-        "target": "8e5f10bcf8055fa8",
+        "source": "8dd6e856996f492c",
+        "target": "3a8b5a957b5cd5d0",
         "weight": 0.6,
         "reason": "Shared entities: Trump"
       },
       {
-        "source": "90684859237a2162",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.559,
-        "reason": "Semantic similarity (0.56)"
+        "source": "8dd6e856996f492c",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
       },
       {
-        "source": "3e584c47c124a4ac",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.577,
-        "reason": "Semantic similarity (0.58)"
+        "source": "1818922452ca0c33",
+        "target": "0c8289af258aa267",
+        "weight": 0.728,
+        "reason": "Shared entities: New Year"
       },
       {
-        "source": "13395fed0410d07f",
-        "target": "7b452242a69ed892",
+        "source": "1818922452ca0c33",
+        "target": "b035bc154a6d0c5a",
+        "weight": 0.6,
+        "reason": "Shared entities: New Year"
+      },
+      {
+        "source": "1818922452ca0c33",
+        "target": "f0e015679dcea904",
+        "weight": 0.6,
+        "reason": "Shared entities: Ukraine"
+      },
+      {
+        "source": "1818922452ca0c33",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: New Year"
+      },
+      {
+        "source": "1818922452ca0c33",
+        "target": "7f22a6bc77bf5df7",
         "weight": 0.507,
         "reason": "Semantic similarity (0.51)"
       },
       {
-        "source": "b44717750c26e296",
+        "source": "1818922452ca0c33",
         "target": "0ed21b206abe693c",
-        "weight": 0.641,
-        "reason": "Semantic similarity (0.64)"
+        "weight": 0.581,
+        "reason": "Semantic similarity (0.58)"
       },
       {
-        "source": "0ed21b206abe693c",
-        "target": "a34c788c9add1992",
+        "source": "f7fa08372c8e3210",
+        "target": "553ac4399450fb49",
+        "weight": 0.74,
+        "reason": "Semantic similarity (0.74)"
+      },
+      {
+        "source": "f7fa08372c8e3210",
+        "target": "2b077c1a141c3257",
+        "weight": 0.505,
+        "reason": "Semantic similarity (0.50)"
+      },
+      {
+        "source": "90684859237a2162",
+        "target": "89afae5c0b003a71",
+        "weight": 0.543,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
+        "source": "0c8289af258aa267",
+        "target": "b035bc154a6d0c5a",
         "weight": 0.6,
-        "reason": "Shared entities: Google News"
+        "reason": "Shared entities: New Year"
+      },
+      {
+        "source": "0c8289af258aa267",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: New Year"
+      },
+      {
+        "source": "0c8289af258aa267",
+        "target": "0ed21b206abe693c",
+        "weight": 0.553,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "91a75102913bf730",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "c9f55c150844262d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "553ac4399450fb49",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "6d7ff998b61d1da5",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "60c125908d2fddec",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "3a8b5a957b5cd5d0",
+        "weight": 0.561,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "b7d92cc380936c87",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "a1d044d76bacdedc",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c0ad56a50fc2e0ff",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "91a75102913bf730",
+        "weight": 0.934,
+        "reason": "Semantic similarity (0.93)"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "c9f55c150844262d",
+        "weight": 0.91,
+        "reason": "Semantic similarity (0.91)"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "6d7ff998b61d1da5",
+        "weight": 0.52,
+        "reason": "Semantic similarity (0.52)"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "60c125908d2fddec",
+        "weight": 0.522,
+        "reason": "Semantic similarity (0.52)"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "b7d92cc380936c87",
+        "weight": 0.537,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
+        "source": "fa8c4deb1661449a",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thaipost"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "c9f55c150844262d",
+        "weight": 0.91,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "553ac4399450fb49",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "6d7ff998b61d1da5",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "60c125908d2fddec",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "b7d92cc380936c87",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "a1d044d76bacdedc",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "91a75102913bf730",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c9f55c150844262d",
+        "target": "553ac4399450fb49",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c9f55c150844262d",
+        "target": "6d7ff998b61d1da5",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c9f55c150844262d",
+        "target": "60c125908d2fddec",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "c9f55c150844262d",
+        "target": "b7d92cc380936c87",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "c9f55c150844262d",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
       },
       {
         "source": "c9f55c150844262d",
         "target": "a1d044d76bacdedc",
         "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "4788f399b75ae1cc",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "bb923f33c3e88917",
-        "weight": 0.582,
-        "reason": "Semantic similarity (0.58)"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "7b452242a69ed892",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "3e444e6fc2277257",
-        "weight": 0.563,
-        "reason": "Semantic similarity (0.56)"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "c9f55c150844262d",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "a1d044d76bacdedc",
-        "target": "4788f399b75ae1cc",
-        "weight": 0.6,
         "reason": "Shared entities: LINE TODAY, Thairath"
       },
       {
-        "source": "a1d044d76bacdedc",
-        "target": "bb923f33c3e88917",
+        "source": "c9f55c150844262d",
+        "target": "deb30f147c46c210",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "a1d044d76bacdedc",
-        "target": "7b452242a69ed892",
+        "source": "c9f55c150844262d",
+        "target": "b2bdb87d32f76caf",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "a1d044d76bacdedc",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thairath"
-      },
-      {
-        "source": "a1d044d76bacdedc",
-        "target": "65ccbebbb9479f40",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "a1d044d76bacdedc",
-        "target": "522b3f0b15a578ee",
+        "source": "c9f55c150844262d",
+        "target": "d35ad4c57b8787d2",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "a1d044d76bacdedc",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thairath"
-      },
-      {
-        "source": "a1d044d76bacdedc",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "4788f399b75ae1cc",
-        "target": "bb923f33c3e88917",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "4788f399b75ae1cc",
-        "target": "7b452242a69ed892",
+        "source": "c9f55c150844262d",
+        "target": "89afae5c0b003a71",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "4788f399b75ae1cc",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.619,
-        "reason": "Shared entities: LINE TODAY, Thairath"
-      },
-      {
-        "source": "4788f399b75ae1cc",
-        "target": "65ccbebbb9479f40",
+        "source": "c9f55c150844262d",
+        "target": "2b077c1a141c3257",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "4788f399b75ae1cc",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "4788f399b75ae1cc",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thairath"
-      },
-      {
-        "source": "4788f399b75ae1cc",
-        "target": "6d7ff998b61d1da5",
+        "source": "c9f55c150844262d",
+        "target": "8847b277db300c3d",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "bb923f33c3e88917",
-        "target": "7b452242a69ed892",
-        "weight": 0.633,
-        "reason": "Shared entities: TrueID"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "3e444e6fc2277257",
-        "weight": 0.639,
-        "reason": "Shared entities: TrueID"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "65ccbebbb9479f40",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.6,
-        "reason": "Shared entities: TrueID"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "a34c788c9add1992",
-        "weight": 0.598,
-        "reason": "Semantic similarity (0.60)"
-      },
-      {
-        "source": "bb923f33c3e88917",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "7b452242a69ed892",
-        "target": "3e444e6fc2277257",
-        "weight": 0.623,
-        "reason": "Shared entities: TrueID"
-      },
-      {
-        "source": "7b452242a69ed892",
-        "target": "c8fdb1551df575a6",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "7b452242a69ed892",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath, TrueID"
-      },
-      {
-        "source": "7b452242a69ed892",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: Thairath"
-      },
-      {
-        "source": "7b452242a69ed892",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.502,
-        "reason": "Semantic similarity (0.50)"
-      },
-      {
-        "source": "3e444e6fc2277257",
-        "target": "522b3f0b15a578ee",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS, TrueID"
-      },
-      {
-        "source": "3e444e6fc2277257",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "3e444e6fc2277257",
+        "source": "553ac4399450fb49",
         "target": "6d7ff998b61d1da5",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "d0863b49b05f6e58",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: Sanook"
-      },
-      {
-        "source": "c8fdb1551df575a6",
-        "target": "65ccbebbb9479f40",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "c8fdb1551df575a6",
-        "target": "522b3f0b15a578ee",
+        "source": "553ac4399450fb49",
+        "target": "60c125908d2fddec",
         "weight": 0.6,
         "reason": "Shared entities: Thairath"
       },
       {
-        "source": "c8fdb1551df575a6",
-        "target": "cd89178fcf4b3491",
+        "source": "553ac4399450fb49",
+        "target": "b7d92cc380936c87",
         "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thairath"
+        "reason": "Shared entities: Thairath"
       },
       {
-        "source": "c8fdb1551df575a6",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
+        "source": "553ac4399450fb49",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.586,
+        "reason": "Semantic similarity (0.59)"
       },
       {
-        "source": "65ccbebbb9479f40",
-        "target": "cd89178fcf4b3491",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "65ccbebbb9479f40",
-        "target": "6d7ff998b61d1da5",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "522b3f0b15a578ee",
-        "target": "cd89178fcf4b3491",
+        "source": "553ac4399450fb49",
+        "target": "a1d044d76bacdedc",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS, Thairath"
       },
       {
-        "source": "522b3f0b15a578ee",
-        "target": "6d7ff998b61d1da5",
+        "source": "553ac4399450fb49",
+        "target": "deb30f147c46c210",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "cd89178fcf4b3491",
-        "target": "6d7ff998b61d1da5",
+        "source": "553ac4399450fb49",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "553ac4399450fb49",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "553ac4399450fb49",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "553ac4399450fb49",
+        "target": "2b077c1a141c3257",
+        "weight": 0.532,
+        "reason": "Semantic similarity (0.53)"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "60c125908d2fddec",
+        "weight": 0.624,
+        "reason": "Shared entities: Sanook"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "b7d92cc380936c87",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Sanook"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "a1d044d76bacdedc",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.502,
+        "reason": "Semantic similarity (0.50)"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Sanook"
+      },
+      {
+        "source": "6d7ff998b61d1da5",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "b7d92cc380936c87",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: Sanook"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "a1d044d76bacdedc",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.611,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "60c125908d2fddec",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: Sanook"
+      },
+      {
+        "source": "70a0542c710541b0",
+        "target": "8847b277db300c3d",
+        "weight": 0.629,
+        "reason": "Shared entities: Bitcoin"
+      },
+      {
+        "source": "b035bc154a6d0c5a",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: New Year"
+      },
+      {
+        "source": "3a8b5a957b5cd5d0",
+        "target": "05d47de65ff2ba6e",
+        "weight": 0.6,
+        "reason": "Shared entities: Trump"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "3069483a07cb4ce6",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "a1d044d76bacdedc",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thairath"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "b7d92cc380936c87",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3069483a07cb4ce6",
+        "target": "a1d044d76bacdedc",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3069483a07cb4ce6",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3069483a07cb4ce6",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.563,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "3069483a07cb4ce6",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Sanook"
+      },
+      {
+        "source": "3069483a07cb4ce6",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "deb30f147c46c210",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "89afae5c0b003a71",
+        "weight": 0.606,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "a1d044d76bacdedc",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "512dbd691b14359d",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Matichon Online, TrueID"
+      },
+      {
+        "source": "deb30f147c46c210",
+        "target": "b2bdb87d32f76caf",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "deb30f147c46c210",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "deb30f147c46c210",
+        "target": "2b077c1a141c3257",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "deb30f147c46c210",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "b2bdb87d32f76caf",
+        "target": "d35ad4c57b8787d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "b2bdb87d32f76caf",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Thairath"
+      },
+      {
+        "source": "d35ad4c57b8787d2",
+        "target": "89afae5c0b003a71",
+        "weight": 0.6,
+        "reason": "Shared entities: Thairath"
+      },
+      {
+        "source": "2b077c1a141c3257",
+        "target": "8847b277db300c3d",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
       }
     ]
   },
   "mode2_cause_effect": {
     "nodes": [
       {
+        "id": "e683747af9ea2d33",
+        "label": "Trump says US working to get stranded Americans out of Cuba",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "ada96f44d1c571ea",
+        "label": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
         "id": "4ac98e53006750fd",
-        "label": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "label": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite c",
         "category": "politics",
         "region": "EU"
       },
@@ -929,20 +1217,8 @@
         "region": "EU"
       },
       {
-        "id": "26086b128fc0d05d",
-        "label": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
         "id": "8bea8b8d3f09a65d",
         "label": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "2ab9f93400bc54ef",
-        "label": "Bishop says more than 30 Christians beheaded in Mozambique",
         "category": "politics",
         "region": "EU"
       },
@@ -953,8 +1229,14 @@
         "region": "EU"
       },
       {
-        "id": "ada96f44d1c571ea",
-        "label": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "id": "15372f75db46864e",
+        "label": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "7f0306afe8793d1c",
+        "label": "'The toughest year for Cubans' - BBC reports from Havana",
         "category": "politics",
         "region": "EU"
       },
@@ -965,26 +1247,20 @@
         "region": "EU"
       },
       {
-        "id": "3461cff3f5e5c450",
-        "label": "Cubans tell BBC in Havana they want lives to improve but question whether US str",
+        "id": "11e47b53d3cb96ba",
+        "label": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "26086b128fc0d05d",
+        "label": "Tour bus crashes in Turkey, killing 23 and injuring 25",
         "category": "politics",
         "region": "EU"
       },
       {
         "id": "a3023d75828d083c",
         "label": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "2439b1307edcd984",
-        "label": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "4f400812df89e81c",
-        "label": "Former Liberia vice-president ordered back to prison over drug charges",
         "category": "politics",
         "region": "EU"
       }
