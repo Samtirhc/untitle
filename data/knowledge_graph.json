@@ -1,21 +1,7 @@
 {
-  "generated_at": "2027-01-02T07:47:50.946434+00:00",
+  "generated_at": "2027-01-02T15:26:31.766723+00:00",
   "mode1_topic_entity": {
     "nodes": [
-      {
-        "id": "0c5681c962db15ac",
-        "label": "What we know about US and Israel's latest strikes on Iran",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
-      {
-        "id": "e60b0ab2184261ce",
-        "label": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
       {
         "id": "0f1d1b94c6bded7b",
         "label": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -24,29 +10,36 @@
         "credibility_score": 87.5
       },
       {
-        "id": "6dd555cc3a30172d",
-        "label": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 87.5
-      },
-      {
-        "id": "6f7d3211d5f6c543",
-        "label": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "id": "726f18018bebad90",
+        "label": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
+      },
+      {
+        "id": "0c5681c962db15ac",
+        "label": "What we know about US and Israel's latest strikes on Iran",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "53cd2ca41b3309c8",
+        "label": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "b0bebd622f6869f7",
+        "label": "ทยอยกลับปีใหม่ ถนนสาย 24 ผ่านบุรีรัมย์รถเพิ่ม ชะลอตัวสะสม คาดแน่นตลอดวัน - Thaip",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 85.0
       },
       {
         "id": "4761c0f5fb6e0cce",
-        "label": "Cuba says drones targeted in US strikes were for 'defensive' use",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "6f7ab794be5b8f72",
-        "label": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "label": "Cuba says drones targeted in US strikes were for defensive use",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -59,15 +52,43 @@
         "credibility_score": 80.0
       },
       {
-        "id": "86680e51964ad84f",
-        "label": "'Elbows up': How Carney's Canada is pushing back against Trump",
+        "id": "f0985852d136cd9e",
+        "label": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
       },
       {
-        "id": "f0985852d136cd9e",
-        "label": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight",
+        "id": "e1569df8138c7365",
+        "label": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "4af59a20ddcbb37e",
+        "label": "Truck explosion in New York City injures eight people",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "8b578f75cf3c4ecd",
+        "label": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "6dd555cc3a30172d",
+        "label": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "category": "politics",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "6f7ab794be5b8f72",
+        "label": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -75,13 +96,6 @@
       {
         "id": "f5c3bd0675389c9e",
         "label": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "category": "politics",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "8b578f75cf3c4ecd",
-        "label": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
         "category": "politics",
         "region": "EU",
         "credibility_score": 80.0
@@ -101,25 +115,39 @@
         "credibility_score": 80.0
       },
       {
-        "id": "11e47b53d3cb96ba",
-        "label": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "id": "e49db3535f387b0b",
+        "label": "Middle East conflict could tip world closer to recession, economist warns",
+        "category": "economy",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "d72a6dd9c5f5b558",
+        "label": "How Pepsi lost its fizz in the soda wars",
+        "category": "economy",
+        "region": "EU",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "acee1ff85f57584e",
+        "label": "คมนาคม เผยเดินทางปีใหม่ สะสม 4 วัน ทะลุ 11 ล้านคน รถยนต์ผ่านถนน13 สายหลักกว่า 4.",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "3261179665db2eb7",
+        "label": "เสาร์แรกของปี 2570 แห่สักการะ- ขอพรแน่นศาลหลักเมืองกรุงเทพฯ - bangkokbiznews",
+        "category": "general",
+        "region": "TH",
+        "credibility_score": 80.0
+      },
+      {
+        "id": "c6e11768972138b1",
+        "label": "Iran Live Updates: Trump Addresses Nation After Renewed U.S.-Israeli Strikes - T",
         "category": "politics",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "cf38c42d9f596266",
-        "label": "Energy bills rise for millions as price cap jumps by 26%",
-        "category": "economy",
-        "region": "EU",
-        "credibility_score": 80.0
-      },
-      {
-        "id": "15372f75db46864e",
-        "label": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "category": "economy",
-        "region": "EU",
-        "credibility_score": 80.0
+        "region": "US",
+        "credibility_score": 72.5
       },
       {
         "id": "12ec0d7779c3ecca",
@@ -129,46 +157,46 @@
         "credibility_score": 72.5
       },
       {
-        "id": "18653a87ecc78c23",
-        "label": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for",
+        "id": "ca83ae72aa614e3c",
+        "label": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official st",
         "category": "politics",
         "region": "US",
         "credibility_score": 72.5
       },
       {
-        "id": "c42722619e4848ef",
-        "label": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War - The",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 72.5
-      },
-      {
-        "id": "0064656fb48bab7a",
-        "label": "บขส. รับคนกลับกรุงหลังปีใหม่ 70 จัด Shuttle Bus ฟรีเชื่อมรถไฟฟ้า BTS - thansetta",
+        "id": "c854c0250c37d540",
+        "label": "ผบก.ทางหลวง สั่งเปิดช่องทางพิเศษ คาดรถเข้ากรุง 7 แสนคัน แนะช่องทางเลี่ยง - Matic",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "5b103440722d56dc",
-        "label": "สายมูขอนแก่นไม่พลาด! แห่ไหว้ \"ศาลหลักเมืองขอนแก่น\" เชื่อเป็นเสาร์หลักเปิดดวงรับท",
+        "id": "f0f8d230bfc8112d",
+        "label": "7 วันอันตรายปีใหม่ 2570 สะสม 4 วัน (29 ธ.ค.–1 ม.ค.) เสียชีวิต 165 ราย อุบัติเหตุ",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "fb4a45d3b4fef0f1",
-        "label": "ไอคอนสยาม ตอกย้ำตัวจริง Global Countdown Destination หนึ่งเดียวในไทย สร้างทราฟฟิ",
+        "id": "5041d595d96bc58f",
+        "label": "ราคาทองครึ่งสลึงวันนี้ 2 มกราคม 2570 อัปเดตล่าสุด \"ราคาทองรูปพรรณ\" กี่บาทแล้ว - ",
         "category": "general",
         "region": "TH",
         "credibility_score": 72.5
       },
       {
-        "id": "5c17cc4bea515292",
-        "label": "ความมุ่งมั่นและความรับผิดชอบในการดำเนินการ - Vietnam.vn",
-        "category": "general",
+        "id": "758d9cfeac3a8329",
+        "label": "$Invesco QQQ Trust (QQQ.US)$ BTC กราฟ 1 นาที บีบสภาพคล่อง เป้าจาก 47k ถึง 50k แล",
+        "category": "economy",
         "region": "TH",
-        "credibility_score": 72.5
+        "credibility_score": 65.0
+      },
+      {
+        "id": "aeacd3d2cac08374",
+        "label": "ยอดขาย Tesla ฟื้นตัวในปี 2026 ทำสถิติสูงสุดใหม่ท่ามกลางการแข่งขัน EV - Investing",
+        "category": "economy",
+        "region": "TH",
+        "credibility_score": 65.0
       },
       {
         "id": "d7f8cd7c1806e7ba",
@@ -178,22 +206,50 @@
         "credibility_score": 65.0
       },
       {
-        "id": "78004f33cdb43c9a",
-        "label": "$Bitcoin (BTC.CC)$ - Moomoo",
-        "category": "economy",
-        "region": "TH",
+        "id": "2b19d96257fb0722",
+        "label": "Kashmir avalanches death toll rises to 72, several still missing - AP News",
+        "category": "politics",
+        "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "997666c38531db3c",
-        "label": "คริปโตถูกแฮก 86 ครั้งในเดือนธันวาคม สูงสุดของปี แม้ยอดเสียหายลดเหลือ $206 ล้าน -",
-        "category": "economy",
-        "region": "TH",
+        "id": "50f377c65cc57977",
+        "label": "For Eisenkot, a War He Didn’t Want Has Political Advantages - The New York Times",
+        "category": "politics",
+        "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "9dc24b9b90374a3a",
-        "label": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran - Axio",
+        "id": "d93496c4c737238e",
+        "label": "‘Imperialist madness’: Israeli far-Left party condemns Trump’s Iran offensive - ",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "4c179a01a3a2315c",
+        "label": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change - The New York Time",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "4662391e4039cd0a",
+        "label": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "3eedad9a56605fad",
+        "label": "US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi offici",
+        "category": "politics",
+        "region": "US",
+        "credibility_score": 65.0
+      },
+      {
+        "id": "c8b8deee001fa8d2",
+        "label": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
@@ -206,85 +262,36 @@
         "credibility_score": 65.0
       },
       {
-        "id": "834ba5c2c974d302",
-        "label": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran - PBS",
+        "id": "d51d893a7028bafe",
+        "label": "Saudi Arabia Says It Reserves Right to Respond to Iran's Aggression - WSJ",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "cf0f1be3abd7d94f",
-        "label": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. - WS",
+        "id": "4659e557baaa50f8",
+        "label": "US State Department Issues 'Do Not Travel' Warning For Dubai And Other Middle Ea",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "57a837fbde979ac2",
-        "label": "Mourners Gather to Remember the 41 Who Died on Jan. 1 - Newser",
+        "id": "d545358222b38911",
+        "label": "See how the world celebrated to welcome in 2027 - The Washington Post",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "2225f4b9b769ca2b",
-        "label": "UK Government Warns Travellers to Avoid \"All But Essential Travel\" to Dubai and ",
+        "id": "3fa191c4cbc15538",
+        "label": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon - The N",
         "category": "politics",
         "region": "US",
         "credibility_score": 65.0
       },
       {
-        "id": "f4e802fc745976e3",
-        "label": "New Year's Eve: How the world ushered in 2027 - DW.com",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "da35b62a2363b62b",
-        "label": "Pope Leo XIV urges salvation for world dominated by 'worship of power' - Euronew",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "c0c15d635fc39335",
-        "label": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power - Al Jaz",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "85dff8f78420b918",
-        "label": "Germans debate ban after fireworks kill at least two over New Year - Euronews.co",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "72a8b2535c4e2e54",
-        "label": "Rome's stunning, death-defying New Year's tradition - BBC",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "05d47de65ff2ba6e",
-        "label": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan rem",
-        "category": "politics",
-        "region": "US",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "ae2edea8949cc1be",
-        "label": "ทรัมป์ประเมิน 70-30 ผู้นำสูงสุดอิหร่าน-ผู้บัญชาการกองกำลังพิทักษ์ปฏิวัติอาจเสียช",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "d2c1bf2ebc074d6e",
-        "label": "ตร. คุมตัว \"พลอยลดา\" คนสนิท \"จิมมี่\" ฝากขังศาลอาญา ปฏิเสธให้สัมภาษณ์ - pptvhd36",
+        "id": "a26d902a2e881863",
+        "label": "เปิด \"เป้าหมายสังหาร\" โจมตีอิหร่านรอบใหม่ \"มุจตาบา\" ยังไม่รู้ชะตากรรม - pptvhd36",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
@@ -297,57 +304,50 @@
         "credibility_score": 65.0
       },
       {
-        "id": "a7907342c570ac26",
-        "label": "เปิดสถิติอุบัติเหตุปีใหม่ 4 วัน 762 ครั้ง เสียชีวิต 165 คน เจ็บ 710 คน - bangkok",
+        "id": "eb342abd104c5eef",
+        "label": "เซ็นทรัลพัฒนา ปลุก 18 แลนด์มาร์กทั่วไทยคึกคัก เคานต์ดาวน์ 2027 ดึงศิลปิน 700 ชีว",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "cbc9224bfcd8e924",
-        "label": "ฝุ่นพิษยังคลุมกรุง! PM2.5 สีส้ม 70 พื้นที่ “ปทุมวัน” จ่อแตะสีแดง สูงสุด 74.6 มคก",
+        "id": "71be555e018a67f2",
+        "label": "ด่วน! ศาลไม่ให้ประกัน ‘พลอยลดา’ เมียจิมมี่ ชี้พฤติการณ์ร้ายแรงเชื่ออาจหลบหนี - เ",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "4bd445a1924c96fa",
-        "label": "‘คมนาคม‘สรุป 4 วัน เดินทางปีใหม่ทะลุ 11 ล้านคน อุบัติเหตุลด 10% - Thaipost.net",
+        "id": "0b8cebf7517dbded",
+        "label": "PM2.5 เย็นนี้ พุ่งเกินมาตรฐาน 18 จังหวัด กทม.ยังจมฝุ่น เขตบางขุนเทียนสูงสุด - ba",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "b9cab76d0d419fbe",
-        "label": "อ.แม่ออน สรุปการบังคับใช้กฎหมายต่อการจัดกิจกรรมส่งท้ายปีเก่าต้อนรับปีใหม่ 2570 จ",
+        "id": "c7f05daca433b29e",
+        "label": "“โดนัลด์ ทรัมป์” สั่งบุกคิวบาแล้ว - สยามรัฐ",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "cab50ed6c1d8d6ef",
-        "label": "WSJ เผยสหรัฐฯ เตรียมพร้อมโจมตีคิวบารอบ 2 | ทันโลก EXPRESS | 2 ม.ค. 70 - pptvhd36",
+        "id": "5c17cc4bea515292",
+        "label": "ความมุ่งมั่นและความรับผิดชอบในการดำเนินการ - Vietnam.vn",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "93cc665c4bdd7e2d",
-        "label": "คืบหน้าหิมะถล่มอินเดีย จนท.เร่งค้นหาผู้สูญหาย กลางหิมะหนา 4.3 เมตร - TNN Thailan",
+        "id": "2023afe26e576c99",
+        "label": "สหรัฐฯ เจอพายุ ไทยก็หนาว! ขนส่งสะดุด กระทบสินค้าไทยส่งออก - pptvhd36",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
       },
       {
-        "id": "17dc7250be7d4dc7",
-        "label": "สหรัฐจ่อคุมเข้มส่งออกชิป AI เขย่าห่วงโซ่อุปทานโลก จับตาการลงทุนไทย 1.17 ล้านล้าน",
-        "category": "general",
-        "region": "TH",
-        "credibility_score": 65.0
-      },
-      {
-        "id": "a236ff6ee8d8fe47",
-        "label": "ราคา \"ทองคำ\" ไม่เปลี่ยนแปลง \"ทองแท่ง\" ขายออก 57,800 บาท - Thai PBS",
+        "id": "1dc720c7a975f157",
+        "label": "ผบ.IRGC สยบข่าวลือดับ ให้สัมภาษณ์สื่ออิหร่าน ยัน โมจตาบา คาเมเนอี ผู้นำสูงสุดยัง",
         "category": "general",
         "region": "TH",
         "credibility_score": 65.0
@@ -355,608 +355,812 @@
     ],
     "edges": [
       {
-        "source": "0c5681c962db15ac",
-        "target": "e60b0ab2184261ce",
-        "weight": 0.671,
-        "reason": "Shared entities: Iran, Israel"
-      },
-      {
-        "source": "0c5681c962db15ac",
-        "target": "6f7d3211d5f6c543",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "0c5681c962db15ac",
-        "target": "8dd6e856996f492c",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "0c5681c962db15ac",
-        "target": "c42722619e4848ef",
-        "weight": 0.692,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "0c5681c962db15ac",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.594,
-        "reason": "Semantic similarity (0.59)"
-      },
-      {
-        "source": "0c5681c962db15ac",
-        "target": "834ba5c2c974d302",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "e60b0ab2184261ce",
-        "target": "6f7d3211d5f6c543",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "e60b0ab2184261ce",
-        "target": "8dd6e856996f492c",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "e60b0ab2184261ce",
-        "target": "c42722619e4848ef",
-        "weight": 0.795,
-        "reason": "Shared entities: Iran"
-      },
-      {
-        "source": "e60b0ab2184261ce",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.583,
-        "reason": "Semantic similarity (0.58)"
-      },
-      {
-        "source": "e60b0ab2184261ce",
-        "target": "834ba5c2c974d302",
-        "weight": 0.6,
-        "reason": "Shared entities: Iran"
-      },
-      {
         "source": "0f1d1b94c6bded7b",
         "target": "12ec0d7779c3ecca",
-        "weight": 0.762,
+        "weight": 0.784,
         "reason": "Shared entities: Gaza, Israeli, Palestinians"
       },
       {
         "source": "0f1d1b94c6bded7b",
-        "target": "c42722619e4848ef",
-        "weight": 0.513,
-        "reason": "Semantic similarity (0.51)"
-      },
-      {
-        "source": "6dd555cc3a30172d",
-        "target": "18653a87ecc78c23",
-        "weight": 0.655,
-        "reason": "Shared entities: Kashmir"
-      },
-      {
-        "source": "6dd555cc3a30172d",
-        "target": "93cc665c4bdd7e2d",
-        "weight": 0.567,
-        "reason": "Semantic similarity (0.57)"
-      },
-      {
-        "source": "6f7d3211d5f6c543",
-        "target": "4761c0f5fb6e0cce",
+        "target": "d93496c4c737238e",
         "weight": 0.6,
-        "reason": "Shared entities: Cuba"
+        "reason": "Shared entities: Israeli"
       },
       {
-        "source": "6f7d3211d5f6c543",
-        "target": "8dd6e856996f492c",
+        "source": "726f18018bebad90",
+        "target": "0c5681c962db15ac",
         "weight": 0.6,
-        "reason": "Shared entities: Iran, Trump"
+        "reason": "Shared entities: Iran, Israel"
       },
       {
-        "source": "6f7d3211d5f6c543",
-        "target": "15372f75db46864e",
-        "weight": 0.6,
-        "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "6f7d3211d5f6c543",
-        "target": "c42722619e4848ef",
+        "source": "726f18018bebad90",
+        "target": "53cd2ca41b3309c8",
         "weight": 0.6,
         "reason": "Shared entities: Iran"
       },
       {
-        "source": "6f7d3211d5f6c543",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.636,
-        "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "6f7d3211d5f6c543",
-        "target": "834ba5c2c974d302",
-        "weight": 0.631,
-        "reason": "Shared entities: Cuba, Iran"
-      },
-      {
-        "source": "6f7d3211d5f6c543",
-        "target": "05d47de65ff2ba6e",
+        "source": "726f18018bebad90",
+        "target": "8dd6e856996f492c",
         "weight": 0.6,
-        "reason": "Shared entities: Trump"
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "e49db3535f387b0b",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran, Israel"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "ca83ae72aa614e3c",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "50f377c65cc57977",
+        "weight": 0.539,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "4c179a01a3a2315c",
+        "weight": 0.617,
+        "reason": "Semantic similarity (0.62)"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "726f18018bebad90",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "53cd2ca41b3309c8",
+        "weight": 0.706,
+        "reason": "Shared entities: All Bombs, Iran, Mother"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "8dd6e856996f492c",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "e49db3535f387b0b",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran, Israel"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "c6e11768972138b1",
+        "weight": 0.593,
+        "reason": "Semantic similarity (0.59)"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "ca83ae72aa614e3c",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "0c5681c962db15ac",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "8dd6e856996f492c",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "e49db3535f387b0b",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "ca83ae72aa614e3c",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "53cd2ca41b3309c8",
+        "target": "c7f05daca433b29e",
+        "weight": 0.507,
+        "reason": "Semantic similarity (0.51)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "acee1ff85f57584e",
+        "weight": 0.784,
+        "reason": "Semantic similarity (0.78)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "3261179665db2eb7",
+        "weight": 0.674,
+        "reason": "Semantic similarity (0.67)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "c854c0250c37d540",
+        "weight": 0.777,
+        "reason": "Semantic similarity (0.78)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "f0f8d230bfc8112d",
+        "weight": 0.549,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "5041d595d96bc58f",
+        "weight": 0.543,
+        "reason": "Semantic similarity (0.54)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "eb342abd104c5eef",
+        "weight": 0.555,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "0b8cebf7517dbded",
+        "weight": 0.512,
+        "reason": "Semantic similarity (0.51)"
+      },
+      {
+        "source": "b0bebd622f6869f7",
+        "target": "5c17cc4bea515292",
+        "weight": 0.582,
+        "reason": "Semantic similarity (0.58)"
       },
       {
         "source": "4761c0f5fb6e0cce",
-        "target": "834ba5c2c974d302",
+        "target": "e1569df8138c7365",
         "weight": 0.6,
         "reason": "Shared entities: Cuba"
       },
       {
-        "source": "6f7ab794be5b8f72",
-        "target": "57a837fbde979ac2",
-        "weight": 0.616,
-        "reason": "Semantic similarity (0.62)"
+        "source": "4761c0f5fb6e0cce",
+        "target": "c8b8deee001fa8d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Cuba"
+      },
+      {
+        "source": "4761c0f5fb6e0cce",
+        "target": "c7f05daca433b29e",
+        "weight": 0.535,
+        "reason": "Semantic similarity (0.54)"
       },
       {
         "source": "6ec283347ebeb2b3",
         "target": "5c17cc4bea515292",
-        "weight": 0.536,
+        "weight": 0.535,
         "reason": "Semantic similarity (0.54)"
       },
       {
-        "source": "86680e51964ad84f",
-        "target": "15372f75db46864e",
+        "source": "e1569df8138c7365",
+        "target": "4ac98e53006750fd",
         "weight": 0.6,
-        "reason": "Shared entities: Canada"
+        "reason": "Shared entities: Russia, Ukraine"
+      },
+      {
+        "source": "e1569df8138c7365",
+        "target": "c8b8deee001fa8d2",
+        "weight": 0.6,
+        "reason": "Shared entities: Cuba"
+      },
+      {
+        "source": "e1569df8138c7365",
+        "target": "3fa191c4cbc15538",
+        "weight": 0.6,
+        "reason": "Shared entities: Ukraine"
       },
       {
         "source": "8b578f75cf3c4ecd",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.6,
-        "reason": "Shared entities: Day, New Year"
-      },
-      {
-        "source": "8b578f75cf3c4ecd",
-        "target": "f4e802fc745976e3",
+        "target": "ca83ae72aa614e3c",
         "weight": 0.6,
         "reason": "Shared entities: New Year"
       },
       {
-        "source": "8b578f75cf3c4ecd",
-        "target": "85dff8f78420b918",
+        "source": "6dd555cc3a30172d",
+        "target": "2b19d96257fb0722",
         "weight": 0.6,
-        "reason": "Shared entities: New Year"
+        "reason": "Shared entities: Kashmir"
       },
       {
-        "source": "8b578f75cf3c4ecd",
-        "target": "72a8b2535c4e2e54",
+        "source": "6dd555cc3a30172d",
+        "target": "2023afe26e576c99",
         "weight": 0.6,
-        "reason": "Shared entities: New Year"
+        "reason": "Shared entities: BBC"
       },
       {
-        "source": "8b578f75cf3c4ecd",
-        "target": "05d47de65ff2ba6e",
+        "source": "4ac98e53006750fd",
+        "target": "3fa191c4cbc15538",
         "weight": 0.6,
-        "reason": "Shared entities: New Year"
+        "reason": "Shared entities: Ukraine"
       },
       {
         "source": "8dd6e856996f492c",
-        "target": "15372f75db46864e",
-        "weight": 0.6,
-        "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "8dd6e856996f492c",
-        "target": "c42722619e4848ef",
+        "target": "e49db3535f387b0b",
         "weight": 0.6,
         "reason": "Shared entities: Iran"
       },
       {
         "source": "8dd6e856996f492c",
-        "target": "9dc24b9b90374a3a",
+        "target": "ca83ae72aa614e3c",
         "weight": 0.6,
-        "reason": "Shared entities: Trump"
+        "reason": "Shared entities: Iran, Trump"
       },
       {
         "source": "8dd6e856996f492c",
-        "target": "834ba5c2c974d302",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran, Trump"
+      },
+      {
+        "source": "8dd6e856996f492c",
+        "target": "3eedad9a56605fad",
         "weight": 0.6,
         "reason": "Shared entities: Iran"
       },
       {
         "source": "8dd6e856996f492c",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "15372f75db46864e",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.6,
-        "reason": "Shared entities: Trump"
-      },
-      {
-        "source": "15372f75db46864e",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: China, Trump"
-      },
-      {
-        "source": "12ec0d7779c3ecca",
-        "target": "c42722619e4848ef",
-        "weight": 0.544,
-        "reason": "Semantic similarity (0.54)"
-      },
-      {
-        "source": "18653a87ecc78c23",
-        "target": "c0c15d635fc39335",
-        "weight": 0.6,
-        "reason": "Shared entities: France"
-      },
-      {
-        "source": "c42722619e4848ef",
-        "target": "9dc24b9b90374a3a",
-        "weight": 0.633,
-        "reason": "Semantic similarity (0.63)"
-      },
-      {
-        "source": "c42722619e4848ef",
-        "target": "834ba5c2c974d302",
+        "target": "d51d893a7028bafe",
         "weight": 0.6,
         "reason": "Shared entities: Iran"
       },
       {
-        "source": "0064656fb48bab7a",
-        "target": "5b103440722d56dc",
-        "weight": 0.767,
-        "reason": "Semantic similarity (0.77)"
-      },
-      {
-        "source": "0064656fb48bab7a",
-        "target": "d7f8cd7c1806e7ba",
+        "source": "e49db3535f387b0b",
+        "target": "ca83ae72aa614e3c",
         "weight": 0.6,
-        "reason": "Shared entities: TNN Thailand"
+        "reason": "Shared entities: Iran"
       },
       {
-        "source": "0064656fb48bab7a",
-        "target": "93cc665c4bdd7e2d",
+        "source": "e49db3535f387b0b",
+        "target": "d93496c4c737238e",
         "weight": 0.6,
-        "reason": "Shared entities: TNN Thailand"
+        "reason": "Shared entities: Iran"
       },
       {
-        "source": "5b103440722d56dc",
-        "target": "fb4a45d3b4fef0f1",
+        "source": "e49db3535f387b0b",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran, Middle East"
+      },
+      {
+        "source": "e49db3535f387b0b",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "3261179665db2eb7",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5b103440722d56dc",
+        "source": "acee1ff85f57584e",
+        "target": "c854c0250c37d540",
+        "weight": 0.613,
+        "reason": "Semantic similarity (0.61)"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "f0f8d230bfc8112d",
+        "weight": 0.668,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "5041d595d96bc58f",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "155f0d7563ed5add",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, TrueID"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "71be555e018a67f2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "c7f05daca433b29e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "acee1ff85f57584e",
         "target": "5c17cc4bea515292",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5b103440722d56dc",
-        "target": "d2c1bf2ebc074d6e",
+        "source": "acee1ff85f57584e",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, TrueID"
+      },
+      {
+        "source": "acee1ff85f57584e",
+        "target": "1dc720c7a975f157",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5b103440722d56dc",
-        "target": "155f0d7563ed5add",
+        "source": "3261179665db2eb7",
+        "target": "c854c0250c37d540",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "3261179665db2eb7",
+        "target": "f0f8d230bfc8112d",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5b103440722d56dc",
-        "target": "a7907342c570ac26",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "source": "3261179665db2eb7",
+        "target": "5041d595d96bc58f",
+        "weight": 0.685,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
       },
       {
-        "source": "5b103440722d56dc",
-        "target": "cab50ed6c1d8d6ef",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "5b103440722d56dc",
-        "target": "a236ff6ee8d8fe47",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "5c17cc4bea515292",
-        "weight": 0.732,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "fb4a45d3b4fef0f1",
+        "source": "3261179665db2eb7",
         "target": "d7f8cd7c1806e7ba",
-        "weight": 0.57,
-        "reason": "Semantic similarity (0.57)"
-      },
-      {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "d2c1bf2ebc074d6e",
         "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "fb4a45d3b4fef0f1",
+        "source": "3261179665db2eb7",
         "target": "155f0d7563ed5add",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "a7907342c570ac26",
+        "source": "3261179665db2eb7",
+        "target": "eb342abd104c5eef",
+        "weight": 0.505,
+        "reason": "Semantic similarity (0.50)"
+      },
+      {
+        "source": "3261179665db2eb7",
+        "target": "71be555e018a67f2",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "4bd445a1924c96fa",
-        "weight": 0.638,
-        "reason": "Semantic similarity (0.64)"
+        "source": "3261179665db2eb7",
+        "target": "0b8cebf7517dbded",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "cab50ed6c1d8d6ef",
+        "source": "3261179665db2eb7",
+        "target": "c7f05daca433b29e",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "fb4a45d3b4fef0f1",
-        "target": "a236ff6ee8d8fe47",
+        "source": "3261179665db2eb7",
+        "target": "5c17cc4bea515292",
+        "weight": 0.626,
+        "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "3261179665db2eb7",
+        "target": "2023afe26e576c99",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5c17cc4bea515292",
-        "target": "f4e802fc745976e3",
-        "weight": 0.522,
+        "source": "3261179665db2eb7",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "c6e11768972138b1",
+        "target": "ca83ae72aa614e3c",
+        "weight": 0.692,
+        "reason": "Semantic similarity (0.69)"
+      },
+      {
+        "source": "c6e11768972138b1",
+        "target": "d93496c4c737238e",
+        "weight": 0.578,
+        "reason": "Semantic similarity (0.58)"
+      },
+      {
+        "source": "c6e11768972138b1",
+        "target": "4c179a01a3a2315c",
+        "weight": 0.564,
+        "reason": "Semantic similarity (0.56)"
+      },
+      {
+        "source": "c6e11768972138b1",
+        "target": "3eedad9a56605fad",
+        "weight": 0.521,
         "reason": "Semantic similarity (0.52)"
       },
       {
-        "source": "5c17cc4bea515292",
-        "target": "d2c1bf2ebc074d6e",
+        "source": "c6e11768972138b1",
+        "target": "c8b8deee001fa8d2",
+        "weight": 0.519,
+        "reason": "Semantic similarity (0.52)"
+      },
+      {
+        "source": "12ec0d7779c3ecca",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Israeli"
+      },
+      {
+        "source": "ca83ae72aa614e3c",
+        "target": "d93496c4c737238e",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran, Trump"
+      },
+      {
+        "source": "ca83ae72aa614e3c",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "ca83ae72aa614e3c",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "c854c0250c37d540",
+        "target": "5041d595d96bc58f",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c854c0250c37d540",
+        "target": "d7f8cd7c1806e7ba",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c854c0250c37d540",
+        "target": "0b8cebf7517dbded",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c854c0250c37d540",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c854c0250c37d540",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Matichon Online"
+      },
+      {
+        "source": "f0f8d230bfc8112d",
+        "target": "5041d595d96bc58f",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5c17cc4bea515292",
+        "source": "f0f8d230bfc8112d",
         "target": "155f0d7563ed5add",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5c17cc4bea515292",
-        "target": "a7907342c570ac26",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
-      },
-      {
-        "source": "5c17cc4bea515292",
-        "target": "4bd445a1924c96fa",
-        "weight": 0.538,
-        "reason": "Semantic similarity (0.54)"
-      },
-      {
-        "source": "5c17cc4bea515292",
-        "target": "b9cab76d0d419fbe",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY"
-      },
-      {
-        "source": "5c17cc4bea515292",
-        "target": "cab50ed6c1d8d6ef",
+        "source": "f0f8d230bfc8112d",
+        "target": "71be555e018a67f2",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       },
       {
-        "source": "5c17cc4bea515292",
-        "target": "a236ff6ee8d8fe47",
+        "source": "f0f8d230bfc8112d",
+        "target": "c7f05daca433b29e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "f0f8d230bfc8112d",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "f0f8d230bfc8112d",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "f0f8d230bfc8112d",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "d7f8cd7c1806e7ba",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "155f0d7563ed5add",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "71be555e018a67f2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "0b8cebf7517dbded",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "c7f05daca433b29e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "5c17cc4bea515292",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY, Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5041d595d96bc58f",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
       },
       {
         "source": "d7f8cd7c1806e7ba",
-        "target": "93cc665c4bdd7e2d",
-        "weight": 0.6,
-        "reason": "Shared entities: TNN Thailand"
-      },
-      {
-        "source": "78004f33cdb43c9a",
-        "target": "997666c38531db3c",
-        "weight": 0.6,
-        "reason": "Shared entities: Siam Blockchain"
-      },
-      {
-        "source": "78004f33cdb43c9a",
-        "target": "17dc7250be7d4dc7",
-        "weight": 0.6,
-        "reason": "Shared entities: Bitcoin"
-      },
-      {
-        "source": "9dc24b9b90374a3a",
-        "target": "834ba5c2c974d302",
-        "weight": 0.619,
-        "reason": "Semantic similarity (0.62)"
-      },
-      {
-        "source": "9dc24b9b90374a3a",
-        "target": "f4e802fc745976e3",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "9dc24b9b90374a3a",
-        "target": "85dff8f78420b918",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "9dc24b9b90374a3a",
-        "target": "72a8b2535c4e2e54",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "9dc24b9b90374a3a",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year, Trump"
-      },
-      {
-        "source": "834ba5c2c974d302",
-        "target": "cab50ed6c1d8d6ef",
-        "weight": 0.621,
-        "reason": "Semantic similarity (0.62)"
-      },
-      {
-        "source": "f4e802fc745976e3",
-        "target": "85dff8f78420b918",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "f4e802fc745976e3",
-        "target": "72a8b2535c4e2e54",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "f4e802fc745976e3",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "da35b62a2363b62b",
-        "target": "85dff8f78420b918",
-        "weight": 0.6,
-        "reason": "Shared entities: Euronews"
-      },
-      {
-        "source": "85dff8f78420b918",
-        "target": "72a8b2535c4e2e54",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "85dff8f78420b918",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "72a8b2535c4e2e54",
-        "target": "05d47de65ff2ba6e",
-        "weight": 0.6,
-        "reason": "Shared entities: New Year"
-      },
-      {
-        "source": "72a8b2535c4e2e54",
-        "target": "93cc665c4bdd7e2d",
-        "weight": 0.6,
-        "reason": "Shared entities: Google News"
-      },
-      {
-        "source": "d2c1bf2ebc074d6e",
-        "target": "155f0d7563ed5add",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "d2c1bf2ebc074d6e",
-        "target": "a7907342c570ac26",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "d2c1bf2ebc074d6e",
-        "target": "cab50ed6c1d8d6ef",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "d2c1bf2ebc074d6e",
-        "target": "a236ff6ee8d8fe47",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "155f0d7563ed5add",
-        "target": "a7907342c570ac26",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "155f0d7563ed5add",
-        "target": "cbc9224bfcd8e924",
-        "weight": 0.527,
-        "reason": "Semantic similarity (0.53)"
-      },
-      {
-        "source": "155f0d7563ed5add",
-        "target": "4bd445a1924c96fa",
-        "weight": 0.6,
-        "reason": "Shared entities: TrueID"
-      },
-      {
-        "source": "155f0d7563ed5add",
-        "target": "cab50ed6c1d8d6ef",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "155f0d7563ed5add",
-        "target": "a236ff6ee8d8fe47",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "a7907342c570ac26",
-        "target": "4bd445a1924c96fa",
-        "weight": 0.646,
-        "reason": "Semantic similarity (0.65)"
-      },
-      {
-        "source": "a7907342c570ac26",
-        "target": "b9cab76d0d419fbe",
+        "target": "0b8cebf7517dbded",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "a7907342c570ac26",
-        "target": "cab50ed6c1d8d6ef",
-        "weight": 0.6,
-        "reason": "Shared entities: Thai PBS"
-      },
-      {
-        "source": "a7907342c570ac26",
-        "target": "a236ff6ee8d8fe47",
-        "weight": 0.6,
-        "reason": "Shared entities: LINE TODAY, Thai PBS"
-      },
-      {
-        "source": "4bd445a1924c96fa",
-        "target": "b9cab76d0d419fbe",
-        "weight": 0.6,
-        "reason": "Shared entities: Thaipost"
-      },
-      {
-        "source": "b9cab76d0d419fbe",
-        "target": "a236ff6ee8d8fe47",
+        "source": "d7f8cd7c1806e7ba",
+        "target": "5c17cc4bea515292",
         "weight": 0.6,
         "reason": "Shared entities: LINE TODAY"
       },
       {
-        "source": "cab50ed6c1d8d6ef",
-        "target": "a236ff6ee8d8fe47",
+        "source": "50f377c65cc57977",
+        "target": "4c179a01a3a2315c",
+        "weight": 0.618,
+        "reason": "Semantic similarity (0.62)"
+      },
+      {
+        "source": "d93496c4c737238e",
+        "target": "4c179a01a3a2315c",
+        "weight": 0.555,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "d93496c4c737238e",
+        "target": "3eedad9a56605fad",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "d93496c4c737238e",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "4c179a01a3a2315c",
+        "target": "c8b8deee001fa8d2",
+        "weight": 0.624,
+        "reason": "Semantic similarity (0.62)"
+      },
+      {
+        "source": "3eedad9a56605fad",
+        "target": "d51d893a7028bafe",
+        "weight": 0.6,
+        "reason": "Shared entities: Iran"
+      },
+      {
+        "source": "c8b8deee001fa8d2",
+        "target": "c7f05daca433b29e",
+        "weight": 0.573,
+        "reason": "Semantic similarity (0.57)"
+      },
+      {
+        "source": "d545358222b38911",
+        "target": "5c17cc4bea515292",
+        "weight": 0.615,
+        "reason": "Semantic similarity (0.62)"
+      },
+      {
+        "source": "a26d902a2e881863",
+        "target": "c7f05daca433b29e",
+        "weight": 0.582,
+        "reason": "Semantic similarity (0.58)"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "71be555e018a67f2",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "0b8cebf7517dbded",
+        "weight": 0.586,
+        "reason": "Semantic similarity (0.59)"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "c7f05daca433b29e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, TrueID"
+      },
+      {
+        "source": "155f0d7563ed5add",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "eb342abd104c5eef",
+        "target": "5c17cc4bea515292",
+        "weight": 0.548,
+        "reason": "Semantic similarity (0.55)"
+      },
+      {
+        "source": "71be555e018a67f2",
+        "target": "c7f05daca433b29e",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "71be555e018a67f2",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "71be555e018a67f2",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "71be555e018a67f2",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "0b8cebf7517dbded",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: LINE TODAY"
+      },
+      {
+        "source": "c7f05daca433b29e",
+        "target": "5c17cc4bea515292",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "c7f05daca433b29e",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "c7f05daca433b29e",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5c17cc4bea515292",
+        "target": "2023afe26e576c99",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS"
+      },
+      {
+        "source": "5c17cc4bea515292",
+        "target": "1dc720c7a975f157",
+        "weight": 0.6,
+        "reason": "Shared entities: Thai PBS, Vietnam"
+      },
+      {
+        "source": "2023afe26e576c99",
+        "target": "1dc720c7a975f157",
         "weight": 0.6,
         "reason": "Shared entities: Thai PBS"
       }
@@ -965,44 +1169,38 @@
   "mode2_cause_effect": {
     "nodes": [
       {
-        "id": "0c5681c962db15ac",
-        "label": "What we know about US and Israel's latest strikes on Iran",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "e60b0ab2184261ce",
-        "label": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
         "id": "0f1d1b94c6bded7b",
         "label": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "category": "politics",
         "region": "EU"
       },
       {
-        "id": "6dd555cc3a30172d",
-        "label": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "id": "726f18018bebad90",
+        "label": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
         "category": "politics",
         "region": "EU"
       },
       {
-        "id": "6f7d3211d5f6c543",
-        "label": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "id": "0c5681c962db15ac",
+        "label": "What we know about US and Israel's latest strikes on Iran",
         "category": "politics",
         "region": "EU"
+      },
+      {
+        "id": "53cd2ca41b3309c8",
+        "label": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "b0bebd622f6869f7",
+        "label": "ทยอยกลับปีใหม่ ถนนสาย 24 ผ่านบุรีรัมย์รถเพิ่ม ชะลอตัวสะสม คาดแน่นตลอดวัน - Thaip",
+        "category": "general",
+        "region": "TH"
       },
       {
         "id": "4761c0f5fb6e0cce",
-        "label": "Cuba says drones targeted in US strikes were for 'defensive' use",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
-        "id": "6f7ab794be5b8f72",
-        "label": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "label": "Cuba says drones targeted in US strikes were for defensive use",
         "category": "politics",
         "region": "EU"
       },
@@ -1013,26 +1211,32 @@
         "region": "EU"
       },
       {
-        "id": "86680e51964ad84f",
-        "label": "'Elbows up': How Carney's Canada is pushing back against Trump",
-        "category": "politics",
-        "region": "EU"
-      },
-      {
         "id": "f0985852d136cd9e",
-        "label": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight",
+        "label": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight",
         "category": "politics",
         "region": "EU"
       },
       {
-        "id": "f5c3bd0675389c9e",
-        "label": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "id": "e1569df8138c7365",
+        "label": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "4af59a20ddcbb37e",
+        "label": "Truck explosion in New York City injures eight people",
         "category": "politics",
         "region": "EU"
       },
       {
         "id": "8b578f75cf3c4ecd",
-        "label": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "label": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+        "category": "politics",
+        "region": "EU"
+      },
+      {
+        "id": "6dd555cc3a30172d",
+        "label": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "category": "politics",
         "region": "EU"
       }
